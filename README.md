@@ -41,11 +41,11 @@ The project aims for stable **30 FPS** on original PSP hardware, with **20–30 
 
 ## Screenshots
 
-The following illustrated placeholders identify the actual captures to be added from a reviewed build. They are **not gameplay images**.
+The first image shows the custom PSP XMB presentation. The remaining illustrated cards are screenshot placeholders, not gameplay images.
 
 | | |
 | --- | --- |
-| ![PSP XMB screenshot placeholder](assets/readme/placeholders/01-xmb.svg)<br>**PSP XMB**<br>Persona4 PORTABLE selected — Icon, background and title visible | ![Daily life / Dialogue screenshot placeholder](assets/readme/placeholders/02-school-dialogue.svg)<br>**Daily life / Dialogue**<br>Yasogami High School — Dialogue box and portrait visible |
+| ![Custom Persona 4 PSP XMB presentation](assets/screenshots/01-xmb.webp)<br>**PSP XMB**<br>Custom icon, background and game information panel | ![Daily life / Dialogue screenshot placeholder](assets/readme/placeholders/02-school-dialogue.svg)<br>**Daily life / Dialogue**<br>Yasogami High School — Dialogue box and portrait visible |
 | ![Town exploration screenshot placeholder](assets/readme/placeholders/03-shopping-district.svg)<br>**Town exploration**<br>Central Shopping District — Character, scenery, date and HUD | ![Camp / Persona menu screenshot placeholder](assets/readme/placeholders/04-camp-persona.svg)<br>**Camp / Persona menu**<br>Open the Persona status screen — Show artwork, stats and skills |
 | ![Dungeon exploration screenshot placeholder](assets/readme/placeholders/05-dungeon-map.svg)<br>**Dungeon exploration**<br>Yukiko's Castle — early floor — Protagonist and minimap visible | ![Battle / Command menu screenshot placeholder](assets/readme/placeholders/06-battle-menu.svg)<br>**Battle / Command menu**<br>Normal encounter, player turn — Command wheel, party and enemies |
 | ![Velvet Room / Fusion screenshot placeholder](assets/readme/placeholders/07-velvet-fusion.svg)<br>**Velvet Room / Fusion**<br>Normal two-Persona fusion — Fusion preview or card animation | ![Social Stats screenshot placeholder](assets/readme/placeholders/08-social-stats.svg)<br>**Social Stats**<br>Status > Social Stats — Five rank labels and radar chart |

@@ -1,12 +1,12 @@
 # Screenshot capture checklist
 
-Eight gallery slots are prepared in the README. Capture these from an actual reviewed build, keep the originals local, and add only individually approved, rights-cleared images. The SVG cards are intentionally empty illustrations, not examples of game output.
+Eight gallery slots are prepared in the README. Slot 01 now shows a supplied XMB screenshot in this private preview; the remaining seven slots are illustrated placeholders, not examples of game output. Keep originals local and review build provenance and display rights before publication.
 
 ## Main gallery
 
 | Capture | Scene and action | What should be visible | Intended filename |
 | --- | --- | --- | --- |
-| 01 — PSP XMB | PSP Go or PSP-3000, Game menu. Highlight Persona4 PORTABLE and wait until the XMB icon/background finish appearing. Capture the selected title before launch. | Show the custom PSP menu presentation. No other profile names, notifications or personal details. | `01-xmb.png` |
+| 01 — PSP XMB | PSP Go or PSP-3000, Game menu. Highlight Persona4 PORTABLE and wait until the XMB icon/background finish appearing. Capture the selected title before launch. | Show the custom PSP menu presentation. No other profile names, notifications or personal details. | `01-xmb.webp` — supplied |
 | 02 — Daily life / Dialogue | Early-game school or classroom scene. Capture a settled dialogue with a speaker portrait, name, readable text and the full dialogue box. | Show the widescreen dialogue layout and natural portrait proportions. Avoid plot-revealing text. | `02-school-dialogue.png` |
 | 03 — Town exploration | Central Shopping District, South or North. Choose a normal daytime view with the protagonist in the field and the location/date HUD visible. | Show native 3D exploration, world presentation and field HUD. No intentional camera clipping or artificial composition. | `03-shopping-district.png` |
 | 04 — Camp / Persona menu | Open the camp menu, select Persona and show a Persona detail screen with the illustration, stats, affinity icons and skills fully settled. | Show the 16:9 interface adaptation and readable, proportionate menus. Use a non-spoiler early Persona. | `04-camp-persona.png` |
@@ -28,6 +28,6 @@ Eight gallery slots are prepared in the README. Capture these from an actual rev
 - Capture settled UI and ordinary playable scenes. Keep the date/phase, scene and character visible where useful; avoid major story spoilers.
 - Keep an original local copy. Note the build/version, platform (PSP model or PPSSPP and backend), scene and capture date separately for each file.
 - No raw logs, personal data, save files, game data or screenshots whose display rights have not been cleared in this repository. A screenshot does not establish a performance or stability claim.
-- Final review: select the latest approved representative captures; add only cleared images under `assets/screenshots/`, update the corresponding README image link from the SVG placeholder to the actual PNG, and check light and dark GitHub themes. No broken image links before final images are ready.
+- Final review: select the latest approved representative captures; add only cleared images under `assets/screenshots/`, update the corresponding README image link from the SVG placeholder to the actual image, and check light and dark GitHub themes. No broken image links before final images are ready.
 
-All slots are currently pending real captures. The intended PNG filenames are provided so each later image can be matched without guesswork.
+**Progress: 1/8 supplied, 7/8 pending.** Slot 01 is the original 480 × 272 WebP supplied by the maintainer. The exact build, PSP model or capture method, and date are not yet documented. Review publication rights and final-build relevance before making the repository public. The remaining filenames identify the intended captures.
