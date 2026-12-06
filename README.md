@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/readme/banner.svg" alt="Persona4 PORTABLE — unofficial native PSP port" width="100%">
+  <img src="assets/readme/banner.webp" alt="Persona4 PORTABLE — unofficial native PSP port" width="100%">
 </p>
 
 <h1 align="center">Persona4 PORTABLE</h1>
