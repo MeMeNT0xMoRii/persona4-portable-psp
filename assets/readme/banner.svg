@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="244" viewBox="0 0 1000 244" role="img" aria-labelledby="title desc">
+  <title id="title">Persona4 PORTABLE</title><desc id="desc">Independent unofficial PSP port project, experimental alpha in development</desc>
+  <rect width="1000" height="244" rx="14" fill="#171717"/>
+  <path d="M0 0H704L626 194H0Z" fill="#EAC42B"/>
+  <path d="M707 0H731L653 194H629Z" fill="#F5D646"/>
+  <path d="M1000 0V194H860L939 0Z" fill="#252525"/>
+  <path d="M0 194H1000V244H0Z" fill="#171717"/>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <text x="44" y="34" font-size="13" font-weight="700" letter-spacing="3" fill="#171717">UNOFFICIAL NATIVE PSP PORT</text>
+    <text x="42" y="110" font-size="70" font-weight="800" font-style="italic" fill="#171717">Persona4</text>
+    <text x="46" y="159" font-size="36" letter-spacing="11" font-weight="800" fill="#171717">PORTABLE</text>
+    <text x="747" y="76" font-size="12" font-weight="700" letter-spacing="2" fill="#EAC42B">PS2 → PSP</text>
+    <text x="747" y="101" font-size="16" font-weight="700" fill="#F2F2F2">Faithful widescreen</text>
+    <text x="747" y="124" font-size="16" font-weight="700" fill="#F2F2F2">Real hardware</text>
+    <text x="747" y="147" font-size="16" font-weight="700" fill="#F2F2F2">Native gameplay</text>
+    <text x="44" y="225" font-size="13" font-weight="700" letter-spacing="2" fill="#EAC42B">ALPHA IN DEVELOPMENT</text>
+    <text x="954" y="225" text-anchor="end" font-size="13" fill="#D0D0D0">Original PS2 game required</text>
+  </g>
+</svg>

@@ -1,1 +1,124 @@
-# persona4-portable-psp
+<p align="center">
+  <img src="assets/readme/banner.svg" alt="Persona4 PORTABLE — unofficial native PSP port" width="100%">
+</p>
+
+<h1 align="center">Persona4 PORTABLE</h1>
+<p align="center">
+  <strong>An experimental native port of the original PlayStation 2 version of Persona 4 for the PlayStation Portable.</strong>
+</p>
+<p align="center">
+  <a href="#about-the-project">About</a> ·
+  <a href="#screenshots">Screenshots</a> ·
+  <a href="#installation">Installation</a> ·
+  <a href="#roadmap">Roadmap</a> ·
+  <a href="#credits">Credits</a>
+</p>
+
+> **Work in progress — first public alpha in preparation.** This repository is currently a private preview. No public release package is available yet. An original Persona 4 PS2 disc image will be required; no game files are included.
+
+## About the project
+
+Persona4 PORTABLE brings the original PS2 release of *Shin Megami Tensei: Persona 4* to the PSP as a native game port, rather than running the game through a PS2 emulator.
+
+The project started as a fork of [dreikk91's Persona 4 PSP port](https://github.com/dreikk91/persona4-psp), which is based on [Raikaru's Persona 4 decompilation](https://github.com/Raikaru/Persona4-Decompilation). Since then, it has taken its own development direction, with extensive work on widescreen UI, graphical fidelity, performance, stability and PSP-specific presentation.
+
+The goal is to preserve the original game's atmosphere, mechanics and visual identity while making it feel like a natural PSP title. Persona 4 Golden serves as a visual reference for adapting the original 4:3 interface to the PSP's widescreen display — this is a port of the original PS2 game, not a port of Golden.
+
+## Development progress
+
+- **Native PSP gameplay:** earlier development builds have demonstrated daily life, dungeon exploration, battles and Velvet Room features on real PSP hardware.
+- **Widescreen UI:** numerous menus, dialogue layouts, portraits, battle interfaces and other UI elements have been adapted for the PSP display, using the PS2 original and Golden as visual references.
+- **Custom PSP presentation:** project-specific XMB title and artwork, with local appearance customization in the experimental Windows preparation tool.
+- **Graphics and performance:** ongoing renderer, texture, effect, memory and frame-pacing improvements, with an emphasis on preserving visual quality.
+- **Stability and testing:** iterative hardware and PPSSPP testing, crash investigation, save/load checks and regression fixes.
+- **Windows preparation:** private builder previews have been used to create installations locally from an original PS2 ISO. Release-specific builder and hardware validation remain in progress.
+
+The first alpha is not yet a certified complete playthrough. Some graphical glitches, performance drops and stability issues remain under investigation.
+
+### Performance target
+
+The project aims for stable **30 FPS** on original PSP hardware, with **20–30 FPS** as the target range for particularly demanding scenes. These are development targets, not guaranteed frame rates. Emulator results are not treated as PSP hardware benchmarks.
+
+## Screenshots
+
+The following illustrated placeholders identify the actual captures to be added from a reviewed build. They are **not gameplay images**.
+
+| | |
+| --- | --- |
+| ![PSP XMB screenshot placeholder](assets/readme/placeholders/01-xmb.svg)<br>**PSP XMB**<br>Persona4 PORTABLE selected — Icon, background and title visible | ![Daily life / Dialogue screenshot placeholder](assets/readme/placeholders/02-school-dialogue.svg)<br>**Daily life / Dialogue**<br>Yasogami High School — Dialogue box and portrait visible |
+| ![Town exploration screenshot placeholder](assets/readme/placeholders/03-shopping-district.svg)<br>**Town exploration**<br>Central Shopping District — Character, scenery, date and HUD | ![Camp / Persona menu screenshot placeholder](assets/readme/placeholders/04-camp-persona.svg)<br>**Camp / Persona menu**<br>Open the Persona status screen — Show artwork, stats and skills |
+| ![Dungeon exploration screenshot placeholder](assets/readme/placeholders/05-dungeon-map.svg)<br>**Dungeon exploration**<br>Yukiko's Castle — early floor — Protagonist and minimap visible | ![Battle / Command menu screenshot placeholder](assets/readme/placeholders/06-battle-menu.svg)<br>**Battle / Command menu**<br>Normal encounter, player turn — Command wheel, party and enemies |
+| ![Velvet Room / Fusion screenshot placeholder](assets/readme/placeholders/07-velvet-fusion.svg)<br>**Velvet Room / Fusion**<br>Normal two-Persona fusion — Fusion preview or card animation | ![Social Stats screenshot placeholder](assets/readme/placeholders/08-social-stats.svg)<br>**Social Stats**<br>Status > Social Stats — Five rank labels and radar chart |
+
+[Detailed screenshot capture checklist](docs/screenshot-guide.md) — exact scenes, framing and filenames for the final gallery.
+
+## Installation
+
+The intended Windows preparation tool will build and prepare the PSP installation locally using your own legally obtained, compatible **Persona 4 (PS2, USA) ISO**. It is not a downloadable copy of the game.
+
+Once the first public alpha is approved, this section will link to the correct preparation package and its checksum, followed by the verified installation steps.
+
+1. Extract the complete Windows preparation package.
+2. Select your original compatible PS2 ISO and an output folder.
+3. Build and prepare the complete PSP installation locally.
+4. Copy the complete generated game folder to the PSP's `PSP/GAME/` directory.
+5. Start the game from the PSP's XMB.
+
+These are the intended steps, not final release instructions. Back up your own saves privately before changing an existing installation. Do not mix files from different builds or share generated game files.
+
+### Compatibility
+
+| Platform | Status |
+| --- | --- |
+| PSP Go | Earlier builds tested on real hardware; current alpha validation pending |
+| PSP-3000 | Earlier builds tested on real hardware; current alpha validation pending |
+| PSP-2000 | Target platform; release-specific compatibility not established |
+| PSP-1000 | 32 MB RAM; compatibility not established, future investigation |
+| PPSSPP | Used for development and debugging; final supported configuration pending |
+| Windows x64 | Intended builder platform; clean-system release validation pending |
+
+## Roadmap
+
+### First public alpha
+
+- Stabilize the runtime and address release-critical crashes and progression issues.
+- Preserve the original game's look and improve widescreen UI fidelity.
+- Continue graphics and performance optimization on actual PSP hardware.
+- Complete and validate the Windows builder, installation process and custom XMB options.
+- Prepare clear documentation, known issues and a straightforward feedback workflow.
+
+### Planned improvements after the first alpha
+
+| Feature | Direction |
+| --- | --- |
+| Manual skill inheritance | Optional manual selection of eligible inherited skills during Persona fusion |
+| Dialogue fast-forward | A convenient way to advance dialogue more quickly while preserving choices and required input |
+| Movement speed options | Explore optional faster field movement without breaking scripted events or game logic |
+| Further graphics improvements | Improve effects, textures, lighting and rendering accuracy |
+| Performance and stability | Continue optimizing demanding areas, frame pacing, memory use and long-session reliability |
+| PSP-1000 feasibility | Investigate whether a viable 32 MB configuration can be achieved |
+| Community feedback | Improve bug reporting and usability based on actual player feedback |
+
+These are plans or research directions, not features of the current build. Feasibility, priority and timing depend on development and testing. The original game's behavior remains the reference.
+
+## Help improve Persona4 PORTABLE
+
+This is an early alpha project. Encountered a bug, crash, graphical issue or performance problem? Please report it when feedback channels open. Your feedback helps shape future builds.
+
+The public issue forms and known-issues guide will be linked here once they are ready. Useful reports identify the build, PSP model or emulator configuration, location, reproduction steps and any measured performance. Never upload original game files, personal saves, raw logs or private information.
+
+## Credits
+
+- [dreikk91 / persona4-psp](https://github.com/dreikk91/persona4-psp) — the original PSP port and its contributors; the foundation of this project.
+- [Raikaru / Persona4-Decompilation](https://github.com/Raikaru/Persona4-Decompilation) — the PS2 decompilation and its contributors.
+- [PSPDEV / PSPSDK](https://github.com/pspdev/pspsdk) — the PSP development toolchain and SDK.
+- [MeMeNT0xMoRii / original development fork](https://github.com/MeMeNT0xMoRii/persona4-portable) — project direction, custom presentation, widescreen adaptation, debugging, QA and further development.
+
+Development is substantially AI-assisted, with hands-on hardware testing, reference comparisons, visual design and project decisions led by the maintainer. A complete attribution and third-party license inventory will accompany any approved public distribution.
+
+## Rights and distribution
+
+Persona4 PORTABLE is an unofficial fan project and is not affiliated with or endorsed by Atlus, Sega or Sony. Persona 4 and its associated content belong to their respective rights holders.
+
+No original game ISO, prebuilt game executable, extracted resources or private saves are distributed here. The intended source-build approach requires the user's own compatible disc image. Source and third-party redistribution rights are being reviewed separately.
+
