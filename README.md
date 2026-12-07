@@ -41,14 +41,14 @@ The project aims for stable **30 FPS** on original PSP hardware, with **20–30 
 
 ## Screenshots
 
-The first image shows the custom PSP XMB presentation. The remaining illustrated cards are screenshot placeholders, not gameplay images.
+A selection of screenshots from development builds, showing the custom PSP XMB, widescreen UI, exploration, battles and Persona fusion. These images illustrate the project's current direction; they do not represent a certified final release.
 
 | | |
 | --- | --- |
-| ![Custom Persona 4 PSP XMB presentation](assets/screenshots/01-xmb.webp)<br>**PSP XMB**<br>Custom icon, background and game information panel | ![Daily life / Dialogue screenshot placeholder](assets/readme/placeholders/02-school-dialogue.svg)<br>**Daily life / Dialogue**<br>Yasogami High School — Dialogue box and portrait visible |
-| ![Town exploration screenshot placeholder](assets/readme/placeholders/03-shopping-district.svg)<br>**Town exploration**<br>Central Shopping District — Character, scenery, date and HUD | ![Camp / Persona menu screenshot placeholder](assets/readme/placeholders/04-camp-persona.svg)<br>**Camp / Persona menu**<br>Open the Persona status screen — Show artwork, stats and skills |
-| ![Dungeon exploration screenshot placeholder](assets/readme/placeholders/05-dungeon-map.svg)<br>**Dungeon exploration**<br>Yukiko's Castle — early floor — Protagonist and minimap visible | ![Battle / Command menu screenshot placeholder](assets/readme/placeholders/06-battle-menu.svg)<br>**Battle / Command menu**<br>Normal encounter, player turn — Command wheel, party and enemies |
-| ![Velvet Room / Fusion screenshot placeholder](assets/readme/placeholders/07-velvet-fusion.svg)<br>**Velvet Room / Fusion**<br>Normal two-Persona fusion — Fusion preview or card animation | ![Social Stats screenshot placeholder](assets/readme/placeholders/08-social-stats.svg)<br>**Social Stats**<br>Status > Social Stats — Five rank labels and radar chart |
+| ![Custom Persona 4 PSP XMB presentation](assets/screenshots/01-xmb.webp)<br>**PSP XMB**<br>Custom icon, background and game information panel | ![Daily life / Dialogue](assets/screenshots/02-school-dialogue.webp)<br>**Daily life / Dialogue**<br>Yasogami classroom — Dialogue box and character portrait |
+| ![Town exploration](assets/screenshots/03-shopping-district.webp)<br>**Town exploration**<br>Shopping District, North — Town scenery and field HUD | ![Camp / Persona menu](assets/screenshots/04-camp-persona.webp)<br>**Camp / Persona menu**<br>Persona status — Artwork, stats, affinities and skills |
+| ![Dungeon exploration](assets/screenshots/05-dungeon-map.webp)<br>**Dungeon exploration**<br>Yukiko's Castle 1F — Dungeon navigation and minimap | ![Battle / Command menu](assets/screenshots/06-battle-menu.webp)<br>**Battle / Command menu**<br>Battle commands — Party status and enemy encounter |
+| ![Velvet Room / Fusion](assets/screenshots/07-velvet-fusion.webp)<br>**Velvet Room / Fusion**<br>Fusion result — Persona stats, skills and Social Link EXP bonus | ![Social Stats](assets/screenshots/08-social-stats.webp)<br>**Social Stats**<br>Character status — Five social stats and radar chart |
 
 [Detailed screenshot capture checklist](docs/screenshot-guide.md) — exact scenes, framing and filenames for the final gallery.
 
