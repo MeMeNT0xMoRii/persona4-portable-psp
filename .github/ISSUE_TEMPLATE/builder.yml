@@ -1,0 +1,88 @@
+name: "Windows builder / installation"
+description: "Report preparation, update, dependency, XMB or installation problems."
+title: "[Builder]: "
+body:
+  - type: markdown
+    attributes:
+      value: "Search existing issues and known issues first. Reports may become public. Never attach ISO/game files, generated executables, saves/save hashes, dumps, raw logs, credentials or personal information. Use Unknown where appropriate."
+  - type: input
+    id: builder_version
+    attributes:
+      label: "Builder version"
+      description: "Exact public builder version or Unknown."
+    validations:
+      required: true
+  - type: input
+    id: windows
+    attributes:
+      label: "Windows version / architecture"
+      description: "OS and x64/other, no personal identifiers."
+    validations:
+      required: false
+  - type: dropdown
+    id: mode
+    attributes:
+      label: "Installation mode"
+      options:
+        - "Full installation"
+        - "Update existing installation"
+        - "Other / Unknown"
+    validations:
+      required: true
+  - type: dropdown
+    id: stage
+    attributes:
+      label: "Stage"
+      options:
+        - "Input / validation"
+        - "Download / dependencies"
+        - "Compile / link"
+        - "Resources / conversion"
+        - "Verification"
+        - "XMB"
+        - "Copy / launch"
+        - "Other / Unknown"
+    validations:
+      required: true
+  - type: input
+    id: cache
+    attributes:
+      label: "Cache / connection"
+      description: "Cold or warm cache, online/offline if known."
+    validations:
+      required: false
+  - type: textarea
+    id: error
+    attributes:
+      label: "Error or actual behavior"
+      description: "Redact personal paths and raw logs; include safe stage/error code."
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: "Steps to reproduce"
+      description: "Numbered actions, last action before failure, repeatability. Do not risk an original save."
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: "Expected behavior"
+      description: "What should have happened?"
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: "Optional reviewed evidence"
+      description: "Only relevant, redacted excerpts or rights-cleared screenshots. No raw diagnostics, dumps or saves."
+    validations:
+      required: false
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: "Privacy and report review"
+      options:
+        - label: "I reviewed this report and removed private information and prohibited material."
+          required: true

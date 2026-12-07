@@ -1,0 +1,83 @@
+name: "Performance"
+description: "Report low FPS, stutter or slow gameplay."
+title: "[Performance]: "
+body:
+  - type: markdown
+    attributes:
+      value: "Search existing issues and known issues first. Reports may become public. Never attach ISO/game files, generated executables, saves/save hashes, dumps, raw logs, credentials or personal information. Use Unknown where appropriate."
+  - type: input
+    id: version
+    attributes:
+      label: "Public release / build"
+      description: "Exact public version or build from the release or builder. Unknown if unavailable."
+    validations:
+      required: true
+  - type: dropdown
+    id: platform
+    attributes:
+      label: "Platform"
+      options:
+        - "PSP Go"
+        - "PSP-3000"
+        - "PSP-2000"
+        - "PSP-1000"
+        - "PPSSPP"
+        - "Other / Unknown"
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: "Environment"
+      description: "PSP firmware and clock, or PPSSPP version/backend/render settings. No serial numbers or private paths."
+    validations:
+      required: false
+  - type: input
+    id: scene
+    attributes:
+      label: "Scene / workload"
+      description: "Area, encounter, effect, camera/menu and phase."
+    validations:
+      required: true
+  - type: input
+    id: method
+    attributes:
+      label: "Measurement method and duration"
+      description: "FPS overlay, frame-time capture, or Not measured; include approximate duration."
+    validations:
+      required: true
+  - type: textarea
+    id: observation
+    attributes:
+      label: "Observed performance"
+      description: "FPS/frame times if measured, stutter, speed/audio behavior. Separate real PSP from emulator."
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: "Steps to reproduce"
+      description: "Numbered actions, last action before failure, repeatability. Do not risk an original save."
+    validations:
+      required: true
+  - type: input
+    id: comparison
+    attributes:
+      label: "Comparison (optional)"
+      description: "Prior build, same scene/settings, or baseline if available."
+    validations:
+      required: false
+  - type: textarea
+    id: evidence
+    attributes:
+      label: "Optional reviewed evidence"
+      description: "Only relevant, redacted excerpts or rights-cleared screenshots. No raw diagnostics, dumps or saves."
+    validations:
+      required: false
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: "Privacy and report review"
+      options:
+        - label: "I reviewed this report and removed private information and prohibited material."
+          required: true

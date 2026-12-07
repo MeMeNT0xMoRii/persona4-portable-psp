@@ -1,0 +1,11 @@
+# Distribution policy
+
+Distribute only an explicitly reviewed, rights-cleared preparation utility, approved source/tooling, documentation, applicable notices and checksums. The locally generated game installation stays with the user.
+
+Do not upload an ISO, retail executable, EBOOT/PRX/ELF, compiled game objects, generated game data or numerical recipes containing protected material, extracted resources, converted game audio/video, game archives, saves/save hashes, raw logs, dumps, private paths or credentials.
+
+The final package review must cover all archive entries, nested archives, frozen program resources and DLLs, external source dependencies, corresponding-source obligations and the Git history/refs and automatically generated source archives. An ignore file does not remove previously tracked content. Keep license/provenance information alongside cleared components. No blind mirror of a development checkout.
+
+The local source-build method requires a compatible legally obtained original ISO. Local compilation does not settle rights for underlying code, derived material or bundled tools. Review the exact release archive and the right to publish all repository media and history before changing visibility. Preserve attribution; seek applicable permission or qualified legal review if necessary.
+
+This page does not certify that the pending Alpha 1 package or gallery is cleared for publication.
