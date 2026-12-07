@@ -5,7 +5,7 @@
 - [MeMeNT0xMoRii / original Persona4 PORTABLE development fork](https://github.com/MeMeNT0xMoRii/persona4-portable) — project direction, widescreen adaptations, renderer and system fixes, PSP presentation, testing, debugging and further development. Preserve the contributions and attribution of both projects when changes flow between them.
 - [PSPDEV](https://github.com/pspdev) and [PSPSDK](https://github.com/pspdev/pspsdk) contributors — PSP toolchain, SDK and development infrastructure.
 - pavachan / nemesis2000 — PCSX2 SLUS-21782 widescreen patch reference, as credited in upstream adaptations.
-- Authors and contributors of the third-party preparation tools and libraries — see [Third-party notices](THIRD_PARTY.md).
+- The CPython, Tcl/Tk, PyInstaller, Pillow, PyAV, FFmpeg, vgmstream and meshoptimizer contributors — Windows preparation and media conversion. See [Third-party notices](THIRD_PARTY.md) for candidate versions and links.
 
 Development is substantially AI-assisted, particularly coding with AI/Codex. The maintainer leads project decisions, visual design, real PSP testing, comparison with the PS2 original, and debugging/QA. Thanks to players and testers for constructive feedback.
 

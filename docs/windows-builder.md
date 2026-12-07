@@ -1,34 +1,22 @@
 # Windows builder
 
-The source-build preparation utility compiles the PSP runtime and converts the resources locally from your own compatible Persona 4 PS2 USA ISO. No prebuilt game executable or extracted game data is provided in the public package. The final package name, executable, version, requirements and supported options will be recorded in [Alpha 1 release notes](releases/v0.1.0-alpha.1.md).
+The current private Alpha 1 candidate is **0.1.0-preview.7** for Windows x64. Start **Persona4 PORTABLE Builder.exe** from the fully extracted package. It builds runtime **b651** and prepares resources locally from your own compatible Persona 4 PS2 USA ISO (SLUS-21782). See the [release notes](releases/v0.1.0-alpha.1.md) for download status.
 
-## Standard modes
+## Build and update
 
-| Mode | Purpose |
+| Mode | Inputs and output |
 | --- | --- |
-| **Full installation** | Prepare a complete P4P folder, including executable, matching runtime data, resources, audio and movies. Required for first installation or unknown/incompatible prior installation. |
-| **Update existing installation** | Planned compatible-update mode: select the existing installation/manifest if requested, use the matching ISO when needed, and produce a separate update output with matching launch files and any required changed resources. Availability and exact behavior subject to final package validation. |
+| **Full installation** | Choose the ISO and a separate output folder. The completed installation is written to `P4P`. |
+| **Update existing installation** | Choose the same supported ISO, a compatible existing `P4P` folder and a separate output folder. The builder checks source files and writes `P4P-update`. |
 
-The intended normal interface automatically determines which resource packs need rebuilding. Users should not have to choose internal pack formats. Advanced/developer options are not required for ordinary installs.
+For a fresh build choose **Build & prepare**. The first run may download the pinned PSPDEV compiler, upstream source archive and FFmpeg. An interrupted Full installation can resume using the same builder, ISO and output folder. The progress bar shows completed phases. The current phase reports measured work and verified reuse where available. During ISO hashing, a stable throughput can yield an estimate for that phase.
 
-## Full installation workflow
-
-Select the ISO and a local destination, follow the builder's checks, then start. Initial downloads and compilation may take time depending on the PC, network and cache. No exact duration is guaranteed. Use the same verified inputs when retrying, keep the output/cache local, and follow the actual error instructions. A failed or partial build is not ready to install.
-
-## Updating
-
-1. Back up the entire existing P4P folder and personal saves separately.
-2. Select **Update existing installation** only if the release supports your existing installation. Follow the actual compatibility checks; if the tool requires Full installation, use it.
-3. Generate to a separate PC directory. Check the update manifest and the documented compatible source build.
-4. Apply **all** supplied update files together to a copy of the compatible installation; do not pick only EBOOT.PBP or manually omit data or packs. Normally the matching set includes EBOOT.PBP, p4data.bin and p4str.bin, plus changed/required resources as indicated. Preserve compatible unchanged archives, SOUND, VIDEO and saves.
-5. Verify the resulting installation and launch it. If anything is unclear, stop and use a new Full installation instead. Keep the old working installation and original saves intact.
-
-No unattended overwrite of a PSP installation, automatic report upload or automatic replacement of dependencies is assumed. The actual release package governs supported inputs, modes and error behavior.
+Back up the installed game and saves before updating. Copy all entries listed under `copy_into_p4p` in `P4P-update/update.json` together into a copy of the compatible installation. The set includes matched EBOOT, data, strings and a replacement receipt. The builder adds required replacement packs if necessary. Keep compatible archives, SOUND and VIDEO. If Full installation is requested, use a fresh output directory and keep the original save backup.
 
 ## XMB appearance
 
-The product title is **Persona4 PORTABLE** and installation folder **P4P**. The intended options are project-default or user-supplied PNG icon (ICON0, 144 × 80) and background (PIC1, 480 × 272), reset to default, plus a project information overlay (PIC0, 310 × 180) on/off. Use the preview and preserve image proportions; actual options and validation are confirmed per release. Use only artwork you are entitled to use. Custom art can change the PBP checksum without changing the embedded runtime; do not use appearance alone to identify a build.
+The title is **Persona4 PORTABLE** and the installation folder is **P4P**. Use **Game Icon (ICON0)** to choose an image for a 144 × 80 slot or **Background (PIC1)** for 480 × 272. The builder fits custom images to those slots. **Show Game Description (PIC0)** controls the 310 × 180 overlay. Reset buttons restore the shipped images, and **Reset appearance** turns PIC0 back on. Custom artwork may change the EBOOT checksum while leaving its native payload unchanged. Use artwork you are entitled to use.
 
 ## Feedback
 
-The intended Report a Bug / Give Feedback actions allow a local, editable report and an explicit copy or browser action. Review it before sharing; do not attach raw logs, personal paths, game data or saves. The [reporting guide](reporting.md) is available separately. No telemetry or automatic upload is intended; actual behavior must be confirmed from the final package.
+**Report a Bug** and **Give Feedback** open editable local reports. Review and copy the report before sharing. The tool writes build diagnostics to `prepare.log` in the output folder. Redact identifying paths before sharing excerpts. See the [reporting guide](reporting.md).

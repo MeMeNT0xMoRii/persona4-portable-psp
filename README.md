@@ -16,7 +16,7 @@
   <a href="#credits">Credits</a>
 </p>
 
-> **Alpha 1 — v0.1.0-alpha.1 in preparation.** The first public alpha is not yet available. An original compatible Persona 4 PS2 USA disc image is required; no game files are included.
+> **Alpha 1 — v0.1.0-alpha.1 in private staging.** The b651 candidate and Windows builder have completed host checks. PSP hardware acceptance and distribution clearance are pending. A compatible original Persona 4 PS2 USA disc image is required.
 >
 > [Installation guide](docs/installation.md) · [Windows builder](docs/windows-builder.md) · [Release notes](docs/releases/v0.1.0-alpha.1.md) · [Known issues](docs/known-issues.md)
 
@@ -62,7 +62,7 @@ A selection of screenshots from development builds, showing the custom PSP XMB, 
 
 The Windows preparation tool builds the PSP runtime and prepares game resources locally from your own legally obtained, compatible **Persona 4 (PS2, USA) ISO**. It is not a downloadable copy of the game.
 
-**Download:** pending final release approval. The approved builder archive and SHA-256 checksum will be published on this repository's release page.
+**Download:** pending final approval. The Windows builder archive and SHA-256 checksum will appear on the [release page](https://github.com/MeMeNT0xMoRii/persona4-portable-psp/releases) after clearance.
 
 1. Extract the complete approved Windows x64 builder archive to a local PC folder.
 2. Select your compatible original PS2 ISO and a new output folder.
@@ -70,7 +70,7 @@ The Windows preparation tool builds the PSP runtime and prepares game resources 
 4. Copy the complete generated `P4P` folder to `PSP/GAME/` on your PSP.
 5. Launch **Persona4 PORTABLE** from the XMB.
 
-The planned update mode is for an existing compatible installation only. Back up your game folder and saves privately first; do not mix files from different builds. Final UI, requirements, package identity and update support will be confirmed against the released builder.
+The verified update mode checks an existing compatible installation and prepares the matched replacement files in a separate folder. Back up the game folder and saves first. Follow the [update instructions](docs/windows-builder.md#build-and-update).
 
 [Detailed installation guide](docs/installation.md) · [Builder and update guide](docs/windows-builder.md) · [Troubleshooting](docs/troubleshooting.md)
 
@@ -89,7 +89,7 @@ Encountered a bug, crash, graphical glitch or performance issue? Report it and h
 | PSP-2000 | 64 MB target platform; release-specific compatibility not established |
 | PSP-1000 | 32 MB RAM; not an initial supported target |
 | PPSSPP | Used for development and debugging; release-specific tested configuration pending |
-| Windows x64 | Intended builder platform; final package and host requirements pending |
+| Windows x64 | Packaged builder UI and cache update verified on the staging Windows host |
 
 See [compatibility and testing scope](docs/compatibility.md). No complete playthrough or fixed frame rate is guaranteed.
 

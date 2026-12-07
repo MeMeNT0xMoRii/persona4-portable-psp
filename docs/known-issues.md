@@ -1,26 +1,13 @@
-# Known issues — Alpha 1
+# Known issues and testing limits
 
-**Pre-release inventory structure.** The final candidate has not yet been accepted. Do not interpret historical reports as confirmed current Alpha 1 defects, or untested items as fixed.
+## Observed in the b651 candidate
 
-## Confirmed limitations
+- Visual issues remain in selected effects and UI states. In the PPSSPP sample, Fusion Forecast showed leftover content on the left when changing to Tomorrow. The Velvet Room had a bright region near the table. The precise conditions and affected phases of other effects remain under investigation.
+- Audio checks were partial. Dungeon footstep timing was adjusted. Some diagnostic audio errors occurred in the PPSSPP battle sample, although that sample recorded no underruns. The original Persona-change sound and other individual cues still need hardware listening checks.
 
-- Early experimental port; no certified complete playthrough.
-- PSP-1000 compatibility is not established.
-- Performance is scene-dependent; 30 FPS is a target, not a guarantee.
-- Original compatible PS2 USA ISO required; other editions and save migration are not established.
+## Coverage still open
 
-## Release-specific issues
+- A continuous Castle 8F → 7F → 6F run, longer combat sequences, suspend/resume and the release candidate on original PSP hardware are still open. Short PPSSPP samples reached 6F by individual routes, completed battles and exercised Save/Load.
+- The PSP-1000's 32 MB configuration, other PS2 editions and complete playthroughs are outside the verified scope. Performance varies by scene and device. See [Compatibility](compatibility.md).
 
-This table is populated from the accepted runtime/Windows builder and real PSP test results before publication. Critical crash, progression, save corruption, safety or builder-identity failures prevent release rather than becoming accepted cosmetic limitations.
-
-| ID / area | Actual symptom and affected scene | Tested platform / version | Workaround (if verified) |
-| --- | --- | --- | --- |
-| Pending | Final noncritical issue list not yet confirmed | Pending | None established |
-
-Review candidate categories: graphics/effects, UI/layout, scene-dependent performance, audio, compatibility and builder usability. Include only reproducible residual issues or explicitly marked unverified areas. Do not list old fixes as present defects or invent workarounds.
-
-## Planned features, not bugs
-
-Manual skill inheritance, dialogue fast-forward, optional movement-speed improvements and PSP-1000 feasibility investigation remain future work.
-
-See [reporting](reporting.md) and [release notes](releases/v0.1.0-alpha.1.md). If a serious regression appears after release, stop using the affected build for critical saves, preserve a backup and follow the maintainer's withdrawal/update notice.
+For installation problems see [Troubleshooting](troubleshooting.md). See the [reporting guide](reporting.md) for what to include in a useful report.
