@@ -1,6 +1,6 @@
 # Windows builder
 
-The current private Alpha 1 candidate is **0.1.0-preview.7** for Windows x64. Start **Persona4 PORTABLE Builder.exe** from the fully extracted package. It builds runtime **b651** and prepares resources locally from your own compatible Persona 4 PS2 USA ISO (SLUS-21782). See the [release notes](releases/v0.1.0-alpha.1.md) for download status.
+The current private Alpha 1 candidate is **0.1.0-preview.8** for Windows x64. Start **Persona4 PORTABLE Builder.exe** from the fully extracted package. It builds runtime **b651** and prepares resources locally from your own compatible Persona 4 PS2 USA ISO (SLUS-21782). See the [release notes](releases/v0.1.0-alpha.1.md) for download status.
 
 ## Build and update
 
@@ -9,7 +9,9 @@ The current private Alpha 1 candidate is **0.1.0-preview.7** for Windows x64. St
 | **Full installation** | Choose the ISO and a separate output folder. The completed installation is written to `P4P`. |
 | **Update existing installation** | Choose the same supported ISO, a compatible existing `P4P` folder and a separate output folder. The builder checks source files and writes `P4P-update`. |
 
-For a fresh build choose **Build & prepare**. The first run may download the pinned PSPDEV compiler, upstream source archive and FFmpeg. An interrupted Full installation can resume using the same builder, ISO and output folder. The progress bar shows completed phases. The current phase reports measured work and verified reuse where available. During ISO hashing, a stable throughput can yield an estimate for that phase.
+For a fresh build choose **Build & prepare**. The first run may download the pinned PSPDEV compiler, upstream source archive and FFmpeg. An interrupted Full installation can resume using the same builder, ISO and output folder. Use a separate output folder when switching from an older builder version. The progress bar shows completed phases. The current phase reports measured work and verified reuse where available. During ISO hashing, a stable throughput can yield an estimate for that phase.
+
+If a standard H.264 encode does not match the b651 reference, the builder generates that movie with a separately verified deterministic profile. It validates both the image stream and the original movie audio.
 
 Back up the installed game and saves before updating. Copy all entries listed under `copy_into_p4p` in `P4P-update/update.json` together into a copy of the compatible installation. The set includes matched EBOOT, data, strings and a replacement receipt. The builder adds required replacement packs if necessary. Keep compatible archives, SOUND and VIDEO. If Full installation is requested, use a fresh output directory and keep the original save backup.
 

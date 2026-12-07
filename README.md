@@ -16,7 +16,7 @@
   <a href="#credits">Credits</a>
 </p>
 
-> **Alpha 1 — v0.1.0-alpha.1 in private staging.** The b651 candidate and Windows builder have completed host checks. PSP hardware acceptance and distribution clearance are pending. A compatible original Persona 4 PS2 USA disc image is required.
+> **Alpha 1 — v0.1.0-alpha.1 in private staging.** The b651 candidate has passed the Windows Full installation and update checks with builder 0.1.0-preview.8. PSP hardware acceptance and distribution clearance are pending. A compatible original Persona 4 PS2 USA disc image is required.
 >
 > [Installation guide](docs/installation.md) · [Windows builder](docs/windows-builder.md) · [Release notes](docs/releases/v0.1.0-alpha.1.md) · [Known issues](docs/known-issues.md)
 
@@ -89,7 +89,7 @@ Encountered a bug, crash, graphical glitch or performance issue? Report it and h
 | PSP-2000 | 64 MB target platform; release-specific compatibility not established |
 | PSP-1000 | 32 MB RAM; not an initial supported target |
 | PPSSPP | Used for development and debugging; release-specific tested configuration pending |
-| Windows x64 | Packaged builder UI and cache update verified on the staging Windows host |
+| Windows x64 | Packaged builder UI, Full installation and update verified on the staging Windows host |
 
 See [compatibility and testing scope](docs/compatibility.md). No complete playthrough or fixed frame rate is guaranteed.
 
