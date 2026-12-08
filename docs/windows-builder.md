@@ -1,6 +1,6 @@
 # Windows builder
 
-Alpha 1 uses the tested **0.1.0-preview.9** preparation path for Windows x64. Start **Persona4 PORTABLE Builder.exe** from the fully extracted package. It builds runtime **b651** and prepares resources locally from your own compatible Persona 4 PS2 USA ISO (SLUS-21782). See the [release notes](releases/v0.1.0-alpha.1.md) and [release assets](https://github.com/MeMeNT0xMoRii/persona4-portable-psp/releases/tag/v0.1.0-alpha.1) for the actual downloadable package. The exact visual branding may vary with the package; verify its identity using the matching checksum.
+Alpha 1 uses the tested **0.1.0-preview.9** preparation path for Windows x64. Start **Persona4 PORTABLE Builder.exe** from the fully extracted package. It builds runtime **b651** and prepares resources locally from your own compatible Persona 4 PS2 USA ISO (SLUS-21782). See the [release notes](releases/v0.1.0-alpha.1.md) and [release assets](https://github.com/MeMeNT0xMoRii/persona4-portable-psp/releases/tag/v0.1.0-alpha.1) for the actual downloadable package. The published Alpha 1 package uses the TV-themed Windows interface. Verify its identity using the matching release checksum.
 
 ## Build and update
 
@@ -17,7 +17,7 @@ Back up the installed game and saves before updating. Copy all entries listed un
 
 ## XMB appearance
 
-The title is **Persona4 PORTABLE** and the installation folder is **P4P**. Use **Game Icon (ICON0)** to choose an image for a 144 × 80 slot or **Background (PIC1)** for 480 × 272. The builder fits custom images to those slots. **Show Game Description (PIC0)** controls the 310 × 180 overlay. Reset buttons restore the shipped images, and **Reset appearance** turns PIC0 back on. Custom artwork may change the EBOOT checksum while leaving its native payload unchanged. Use artwork you are entitled to use.
+The title is **Persona4 PORTABLE** and the installation folder is **P4P**. Use **Game Icon (ICON0)** to choose an image for a 144 × 80 slot or **Background (PIC1)** for 480 × 272. The builder fits custom images to those slots. **Show Game Description (PIC0)** controls the 310 × 180 overlay. Reset buttons restore the shipped images, and **Reset appearance** turns PIC0 back on. The built-in preview illustrates the XMB layout: its default ICON0 uses a TV pictogram and its default PIC0 omits the logo. These preview-only graphics are not a pixel-exact representation of the default PSP output. The actual generated PSP default artwork uses the original-design assets; custom image selection applies to the actual output. Custom artwork may change the EBOOT checksum while leaving its native payload unchanged. Use artwork you are entitled to use.
 
 ## Feedback
 

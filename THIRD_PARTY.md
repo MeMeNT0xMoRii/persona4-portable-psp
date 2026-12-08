@@ -1,6 +1,6 @@
 # Third-party notices and provenance
 
-This inventory describes the **0.1.0-preview.9** Windows builder candidate. It records provenance and outstanding distribution work for the binaries and sources included or fetched.
+This inventory describes the **0.1.0-preview.9** preparation path used for Alpha 1. It records provenance and outstanding distribution work for the binaries and sources included or fetched.
 
 | Component | Role and release status | Source |
 | --- | --- | --- |
@@ -14,7 +14,7 @@ This inventory describes the **0.1.0-preview.9** Windows builder candidate. It r
 | Pillow 12.3.0 and bundled codecs | Image processing. Retain the component and codec notices. | [Pillow](https://github.com/python-pillow/Pillow) |
 | meshoptimizer v0.25 and linked compiler runtime | Host geometry helper. Preserve the MIT notice and verify coverage of the GCC runtime exception against the actual build. | [meshoptimizer](https://github.com/zeux/meshoptimizer/tree/v0.25), [GCC Runtime Library Exception](https://www.gnu.org/licenses/gcc-exception-3.1.html) |
 | Windows runtime, OpenSSL, and other packaged libraries | The frozen application carries additional DLLs. Verify origin, redistribution terms and notices against the exact archive. | [Microsoft C++ runtime deployment](https://learn.microsoft.com/en-us/cpp/windows/redistributing-visual-cpp-files), [OpenSSL](https://www.openssl.org/) |
-| Windows icon and XMB defaults | Preview.9 was tested with different presentation variants. Exact graphics and their rights must be assessed against the actual package; do not assume every variant uses independently drawn assets. | Project artwork and packaged Builder captures |
+| Windows icon and XMB defaults | The published Alpha 1 uses an independently drawn TV pictogram for the Windows interface and default ICON0 preview, with a separate simplified PIC0 preview. The actual PSP default artwork is inherited from the original-design package and is not replaced by the preview. Exact graphics and their rights must be assessed against the actual package; preview-only changes do not settle the rights for the bundled PSP artwork. | Project artwork and packaged Builder captures |
 | Repository banner and gallery | The current banner contains inherited logos and illustrations; its underlying source and permission for public use remain unresolved. Gameplay captures and historical media require their own rights review. | Respective rights holders |
 
 Original game binaries, extracted assets, generated game data and user saves remain local. See [license scope](LICENSE.md) and [distribution policy](docs/distribution.md).

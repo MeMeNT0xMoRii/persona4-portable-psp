@@ -5,14 +5,14 @@
 ## What you need
 
 - A legally obtained, compatible original Persona 4 PlayStation 2 USA disc image (ISO, SLUS-21782). Other regions, modified images and UNDUB editions are not confirmed for this release. The utility checks compatibility.
-- A Windows x64 PC, local disk space for the ISO, compiler/cache, intermediate resources and output, and internet access for the initial required dependency downloads unless a verified offline workflow is supplied. Exact supported OS and space requirements: see final release notes.
+- A Windows x64 PC, local disk space for the ISO, compiler/cache, intermediate resources and output, and internet access for the initial required dependency downloads unless a verified offline workflow is supplied. Exact supported Windows versions beyond the tested host and minimum disk requirements have not been established; see [compatibility](compatibility.md).
 - A homebrew-capable PSP with 64 MB RAM (Go/2000/3000 target models; actual tested devices listed in [compatibility](compatibility.md)). PSP-1000 support is not established.
 - Enough free storage on the PSP. Keep a private backup of your existing installation and saves.
 
 ## Full installation
 
-1. Open the [Alpha 1 release](https://github.com/MeMeNT0xMoRii/persona4-portable-psp/releases/tag/v0.1.0-alpha.1) and use the Windows builder ZIP and matching SHA-256 checksum under Assets when available. If no builder ZIP is listed, do not download the automatically generated Source code archives as a substitute.
-2. Check the ZIP's SHA-256 with PowerShell: `Get-FileHash -Algorithm SHA256 -LiteralPath 'path-to-downloaded-builder.zip'`. Compare the complete digest with the published checksum from the release. A checksum confirms identity, not that unknown software is trustworthy. Do not bypass security warnings.
+1. Download the [Windows builder ZIP](https://github.com/MeMeNT0xMoRii/persona4-portable-psp/releases/download/v0.1.0-alpha.1/Persona4-PORTABLE-v0.1.0-alpha.1-Builder.zip) and [SHA256SUMS.txt](https://github.com/MeMeNT0xMoRii/persona4-portable-psp/releases/download/v0.1.0-alpha.1/SHA256SUMS.txt) from the [Alpha 1 release](https://github.com/MeMeNT0xMoRii/persona4-portable-psp/releases/tag/v0.1.0-alpha.1). The automatically generated Source code archives are not substitutes for the builder.
+2. Check the ZIP's SHA-256 with PowerShell: `Get-FileHash -Algorithm SHA256 -LiteralPath 'Persona4-PORTABLE-v0.1.0-alpha.1-Builder.zip'`. Compare the complete digest with the published checksum from the release. A checksum confirms identity, not that unknown software is trustworthy. Do not bypass security warnings.
 3. Extract the complete ZIP to a local Windows folder. Keep the executable, companion directories, helpers and source inputs together as supplied. Do not run only an EXE extracted in isolation.
 4. Open **Persona4 PORTABLE Builder.exe**. Choose **Full installation**, select the compatible ISO and a new local PC output folder. Do not build directly onto the PSP.
 5. Check the requirements, choose optional XMB appearance, select **Build & prepare** and wait for completion. Do not interrupt file copying or disconnect storage while writing.

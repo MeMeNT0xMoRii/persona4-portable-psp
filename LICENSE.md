@@ -4,4 +4,4 @@ The original PSP port and the development fork use MIT terms for original contri
 
 The game, its code and assets, recovered or translated retail code, externally fetched decompilation, proprietary SDK or middleware materials, third-party binaries and artwork retain their own rights and terms. A disc is required to build the local installation. Redistribution of material from the game requires a separate basis.
 
-Alpha 1 is an early pre-release. Public visibility and local-build functionality do not establish redistribution permission for the exact builder bundle, underlying source or repository media. Component versions, upstream terms and corresponding-source work are tracked in [Third-party notices](THIRD_PARTY.md) and the [distribution policy](docs/distribution.md).
+Alpha 1 is an early public alpha. Public visibility and local-build functionality do not establish redistribution permission for the exact builder bundle, underlying source or repository media. Component versions, upstream terms and corresponding-source work are tracked in [Third-party notices](THIRD_PARTY.md) and the [distribution policy](docs/distribution.md).

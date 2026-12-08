@@ -17,9 +17,11 @@
   <a href="#credits">Credits</a>
 </p>
 
-> **Alpha 1 — [v0.1.0-alpha.1](https://github.com/MeMeNT0xMoRii/persona4-portable-psp/releases/tag/v0.1.0-alpha.1) (pre-release).** Runtime b651 was played on real PSP hardware through May in the in-game calendar without crashes or progression-blocking issues in that reported session. The Windows builder's Full installation and Update workflows were verified during development. Check the release's Assets section for builder availability and the matching SHA-256 checksum. A compatible original Persona 4 PS2 USA disc image is required. This is an early alpha, not a complete-game certification.
+> **Alpha 1 — [v0.1.0-alpha.1](https://github.com/MeMeNT0xMoRii/persona4-portable-psp/releases/tag/v0.1.0-alpha.1) is available.** Runtime b651 was played on real PSP hardware through May in the in-game calendar without crashes or progression-blocking issues in that reported session. The Windows builder's Full installation and Update workflows were verified during development. The maintainer has downloaded the published builder and reported a successful functionality test. A compatible original Persona 4 PS2 USA disc image is required. This is an early alpha, not a complete-game certification.
 >
-> [Installation guide](docs/installation.md) · [Windows builder](docs/windows-builder.md) · [Release notes](docs/releases/v0.1.0-alpha.1.md) · [Known issues](docs/known-issues.md)
+> **[Download Windows Builder](https://github.com/MeMeNT0xMoRii/persona4-portable-psp/releases/download/v0.1.0-alpha.1/Persona4-PORTABLE-v0.1.0-alpha.1-Builder.zip)** · [SHA-256 checksum](https://github.com/MeMeNT0xMoRii/persona4-portable-psp/releases/download/v0.1.0-alpha.1/SHA256SUMS.txt) · [Release notes](https://github.com/MeMeNT0xMoRii/persona4-portable-psp/releases/tag/v0.1.0-alpha.1)
+>
+> [Installation guide](docs/installation.md) · [Windows builder](docs/windows-builder.md) · [Known issues](docs/known-issues.md) · [X / Twitter @P4Portable](https://x.com/P4Portable)
 
 ## About the project
 
@@ -36,7 +38,7 @@ The goal is to preserve the original game's atmosphere, mechanics and visual ide
 - **Custom PSP presentation:** project-specific XMB title and artwork, with local appearance customization in the experimental Windows preparation tool.
 - **Graphics and performance:** ongoing renderer, texture, effect, memory and frame-pacing improvements, with an emphasis on preserving visual quality.
 - **Stability and testing:** iterative hardware and PPSSPP testing, crash investigation, save/load checks and regression fixes.
-- **Windows preparation:** the Preview.9 preparation path has passed Full installation and Update checks on Windows x64, with a matching b651 native runtime. Exact public package identity must match the release asset and its checksum.
+- **Windows preparation:** the Preview.9 preparation path has passed Full installation and Update checks on Windows x64, with a matching b651 native runtime. The public Alpha 1 download was subsequently tested by the maintainer; broader Windows host coverage remains unverified.
 
 The first alpha is not yet a certified complete playthrough. Some graphical glitches, performance drops and stability issues remain under investigation.
 
@@ -62,13 +64,14 @@ A selection of screenshots from development builds, showing the widescreen UI, e
 
 The Windows preparation tool builds the PSP runtime and prepares game resources locally from your own legally obtained, compatible **Persona 4 (PS2, USA) ISO**. It is not a downloadable copy of the game.
 
-**Download:** [Alpha 1 release and assets](https://github.com/MeMeNT0xMoRii/persona4-portable-psp/releases/tag/v0.1.0-alpha.1). Use the Windows builder ZIP and its matching checksum when available. GitHub's automatically generated source-code archives are not the Windows builder. If the builder ZIP is absent, a playable download is not available yet. See the [Alpha 1 notes](docs/releases/v0.1.0-alpha.1.md) for verification details.
+**Download:** [Windows Builder (22.75 MB)](https://github.com/MeMeNT0xMoRii/persona4-portable-psp/releases/download/v0.1.0-alpha.1/Persona4-PORTABLE-v0.1.0-alpha.1-Builder.zip) · [SHA256SUMS.txt](https://github.com/MeMeNT0xMoRii/persona4-portable-psp/releases/download/v0.1.0-alpha.1/SHA256SUMS.txt) · [Alpha 1 release](https://github.com/MeMeNT0xMoRii/persona4-portable-psp/releases/tag/v0.1.0-alpha.1). Verify the ZIP against its checksum before extracting it. GitHub's automatically generated source-code archives are repository snapshots, not the Windows builder. See the [Alpha 1 notes](docs/releases/v0.1.0-alpha.1.md) for verification details.
 
-1. Extract the complete approved Windows x64 builder archive to a local PC folder.
-2. Select your compatible original PS2 ISO and a new output folder.
-3. Choose **Full installation** and wait until the entire installation has been verified.
-4. Copy the complete generated `P4P` folder to `PSP/GAME/` on your PSP.
-5. Launch **Persona4 PORTABLE** from the XMB.
+1. Extract the entire Windows x64 builder ZIP to a local PC folder.
+2. Launch **Persona4 PORTABLE Builder.exe**.
+3. Choose **Full installation**, select your compatible original PS2 ISO and a new output folder.
+4. Select **Build & prepare** and wait until the entire installation has been verified.
+5. Copy the complete generated `P4P` folder to `PSP/GAME/` on your PSP.
+6. Launch **Persona4 PORTABLE** from the XMB.
 
 The verified update mode checks an existing compatible installation and prepares the matched replacement files in a separate folder. Back up the game folder and saves first. Follow the [update instructions](docs/windows-builder.md#build-and-update).
 
@@ -120,7 +123,7 @@ These are plans or research directions, not features of the current build. Feasi
 
 This is an early alpha project. Encountered a bug, crash, graphical issue or performance problem? Please report it through GitHub Issues. Your feedback helps shape future builds.
 
-The [reporting guide](docs/reporting.md) and [issue forms](https://github.com/MeMeNT0xMoRii/persona4-portable-psp/issues/new/choose) are prepared. Check [known issues](docs/known-issues.md) before reporting. Useful reports identify the build, PSP model or emulator configuration, location, reproduction steps and any measured performance. Never upload original game files, personal saves, raw logs or private information.
+Use the [reporting guide](docs/reporting.md) and [issue forms](https://github.com/MeMeNT0xMoRii/persona4-portable-psp/issues/new/choose). Follow [@P4Portable on X](https://x.com/P4Portable) for project updates. Check [known issues](docs/known-issues.md) before reporting. Useful reports identify the build, PSP model or emulator configuration, location, reproduction steps and any measured performance. Never upload original game files, personal saves, raw logs or private information.
 
 ## Credits
 

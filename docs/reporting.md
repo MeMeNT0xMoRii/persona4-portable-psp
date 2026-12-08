@@ -11,4 +11,4 @@ For performance, include hardware model, clock if known, scene/camera/action, me
 
 For crashes/freeze or possible data loss, stop risking your only save. Preserve your original local logs and crash reports before restarting where possible; only share minimal redacted text if requested and safe. Never attach ISO, game assets/executables, saves, save hashes, dumps, raw logs, usernames, absolute personal paths, credentials, device IDs or private repository references. Optional screenshots must be safe and rights-cleared. Reports are public. For sensitive vulnerabilities see [Security](../SECURITY.md).
 
-Builder feedback may offer a local preview/copy action. No automatic report submission is required. Please do not include personal data. Feature requests and general feedback are welcome, but are not commitments to implement features or release dates.
+The Alpha 1 builder's Report a Bug and Give Feedback actions provide a local editable preview/copy workflow. No automatic report submission is required. Please do not include personal data. Feature requests and general feedback are welcome, but are not commitments to implement features or release dates.
