@@ -16,7 +16,7 @@
   <a href="#credits">Credits</a>
 </p>
 
-> **Alpha 1 — v0.1.0-alpha.1 in private staging.** The b651 candidate has passed the Windows Full installation and update checks with builder 0.1.0-preview.8. PSP hardware acceptance and distribution clearance are pending. A compatible original Persona 4 PS2 USA disc image is required.
+> **Alpha 1 — v0.1.0-alpha.1 in private staging.** The owner accepted b651 after a PSP playtest through May in the in-game calendar with no crash or progression blocker. Full installation and Update have passed with Preview.9. The public builder download is pending clearance for required build inputs and artwork. A compatible original Persona 4 PS2 USA disc image is required.
 >
 > [Installation guide](docs/installation.md) · [Windows builder](docs/windows-builder.md) · [Release notes](docs/releases/v0.1.0-alpha.1.md) · [Known issues](docs/known-issues.md)
 
@@ -62,7 +62,7 @@ A selection of screenshots from development builds, showing the custom PSP XMB, 
 
 The Windows preparation tool builds the PSP runtime and prepares game resources locally from your own legally obtained, compatible **Persona 4 (PS2, USA) ISO**. It is not a downloadable copy of the game.
 
-**Download:** pending final approval. The Windows builder archive and SHA-256 checksum will appear on the [release page](https://github.com/MeMeNT0xMoRii/persona4-portable-psp/releases) after clearance.
+**Download status:** no public Alpha 1 Builder asset is available. See the [Alpha 1 notes](docs/releases/v0.1.0-alpha.1.md) for the current package status.
 
 1. Extract the complete approved Windows x64 builder archive to a local PC folder.
 2. Select your compatible original PS2 ISO and a new output folder.
@@ -84,8 +84,8 @@ Encountered a bug, crash, graphical glitch or performance issue? Report it and h
 
 | Platform | Status |
 | --- | --- |
-| PSP Go | Earlier builds tested on real hardware; Alpha 1 hardware validation pending |
-| PSP-3000 | Earlier builds tested on real hardware; Alpha 1 compatibility pending |
+| PSP Go | Earlier builds tested on real hardware; device-specific Alpha 1 coverage was not reported |
+| PSP-3000 | Earlier builds tested on real hardware; device-specific Alpha 1 coverage was not reported |
 | PSP-2000 | 64 MB target platform; release-specific compatibility not established |
 | PSP-1000 | 32 MB RAM; not an initial supported target |
 | PPSSPP | Used for development and debugging; release-specific tested configuration pending |

@@ -11,7 +11,7 @@
 
 ## Full installation
 
-1. Obtain the approved Windows builder ZIP and its checksum from the [release page](https://github.com/MeMeNT0xMoRii/persona4-portable-psp/releases) once published. There is no approved download yet.
+1. The [release notes](releases/v0.1.0-alpha.1.md) record whether the Windows builder ZIP and its SHA-256 are available. The [release page](https://github.com/MeMeNT0xMoRii/persona4-portable-psp/releases) will host any published download.
 2. Check the ZIP's SHA-256 with PowerShell: `Get-FileHash -Algorithm SHA256 -LiteralPath 'path-to-downloaded-builder.zip'`. Compare the complete digest with the published checksum from the release. A checksum confirms identity, not that unknown software is trustworthy. Do not bypass security warnings.
 3. Extract the complete ZIP to a local Windows folder. Keep the executable, companion directories, helpers and source inputs together as supplied. Do not run only an EXE extracted in isolation.
 4. Open **Persona4 PORTABLE Builder.exe**. Choose **Full installation**, select the compatible ISO and a new local PC output folder. Do not build directly onto the PSP.

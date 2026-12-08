@@ -7,7 +7,7 @@
 
 ## Coverage still open
 
-- A continuous Castle 8F → 7F → 6F run, longer combat sequences, suspend/resume and the release candidate on original PSP hardware are still open. Short PPSSPP samples reached 6F by individual routes, completed battles and exercised Save/Load.
+- A continuous Castle 8F → 7F → 6F run, longer combat sequences, and suspend/resume remain outside the reported route. The owner reported no crash or progression blocker on PSP through May in the in-game calendar. Short PPSSPP samples reached 6F by individual routes, completed battles and exercised Save/Load.
 - The PSP-1000's 32 MB configuration, other PS2 editions and complete playthroughs are outside the verified scope. Performance varies by scene and device. See [Compatibility](compatibility.md).
 
 For installation problems see [Troubleshooting](troubleshooting.md). See the [reporting guide](reporting.md) for what to include in a useful report.

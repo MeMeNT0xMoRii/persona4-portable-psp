@@ -2,13 +2,14 @@
 
 Persona4 PORTABLE is an early experimental native PSP port of the original PS2 USA game, not Golden. A complete playthrough has not been certified.
 
-| Environment | Alpha 1 status before final validation |
+| Environment | Recorded Alpha 1 coverage |
 | --- | --- |
-| PSP Go | Earlier development builds tested; exact builder-generated Alpha 1 output pending |
-| PSP-3000 | Earlier development builds tested; Alpha 1 result pending |
+| Original PSP | Owner-reported b651 pass through May in the in-game calendar. The report does not specify the model or firmware. |
+| PSP Go | Earlier development builds tested; device-specific Alpha 1 coverage not reported |
+| PSP-3000 | Earlier development builds tested; device-specific Alpha 1 coverage not reported |
 | PSP-2000 | Intended 64 MB target; not independently confirmed for Alpha 1 |
 | PSP-1000 | 32 MB; not supported as an established Alpha 1 target |
-| PPSSPP | Development/testing environment; final tested version/backend/settings pending |
+| PPSSPP | Preview.9 Full output checked for boot, opening movies, Load and Entrance Hall in PPSSPP 1.20.4 on Windows. |
 | Windows x64 | Builder target; exact supported OS, disk requirement and final package pending |
 | PS2 disc edition | Original compatible USA SLUS-21782 intended; final accepted input checks pending |
 
