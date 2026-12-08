@@ -6,6 +6,6 @@ Do not upload an ISO, retail executable, EBOOT/PRX/ELF, compiled game objects, g
 
 The final package review must cover all archive entries, nested archives, frozen program resources and DLLs, external source dependencies, corresponding-source obligations and the Git history/refs and automatically generated source archives. An ignore file does not remove previously tracked content. Keep license/provenance information alongside cleared components. No blind mirror of a development checkout.
 
-The local source-build method requires a compatible legally obtained original ISO. Local compilation does not settle rights for underlying code, derived material or bundled tools. Review the exact release archive and the right to publish all repository media and history before changing visibility. Preserve attribution; seek applicable permission or qualified legal review if necessary.
+The local source-build method requires a compatible legally obtained original ISO. Local compilation does not settle rights for underlying code, derived material or bundled tools. Review the exact release archive and the right to publish all repository media and reachable history; public visibility does not establish permission. Preserve attribution; seek applicable permission or qualified legal review if necessary.
 
-This page does not certify that the pending Alpha 1 package or gallery is cleared for publication.
+This page does not certify that the Alpha 1 package, gallery or repository history is cleared for publication.

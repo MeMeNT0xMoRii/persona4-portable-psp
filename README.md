@@ -9,14 +9,15 @@
 <p align="center">
   <a href="#about-the-project">About</a> ·
   <a href="#screenshots">Screenshots</a> ·
-  <a href="#installation">Download & installation</a> ·
+  <a href="https://github.com/MeMeNT0xMoRii/persona4-portable-psp/releases/tag/v0.1.0-alpha.1">Alpha 1 release</a> ·
+  <a href="#installation">Installation</a> ·
   <a href="docs/known-issues.md">Known issues</a> ·
   <a href="#help-improve-persona4-portable">Feedback</a> ·
   <a href="#roadmap">Roadmap</a> ·
   <a href="#credits">Credits</a>
 </p>
 
-> **Alpha 1 — v0.1.0-alpha.1 in private staging.** The owner accepted b651 after a PSP playtest through May in the in-game calendar with no crash or progression blocker. Full installation and Update have passed with Preview.9. The public builder download is pending clearance for required build inputs and historical repository assets. A compatible original Persona 4 PS2 USA disc image is required.
+> **Alpha 1 — [v0.1.0-alpha.1](https://github.com/MeMeNT0xMoRii/persona4-portable-psp/releases/tag/v0.1.0-alpha.1) (pre-release).** Runtime b651 was played on real PSP hardware through May in the in-game calendar without crashes or progression-blocking issues in that reported session. The Windows builder's Full installation and Update workflows were verified during development. Check the release's Assets section for builder availability and the matching SHA-256 checksum. A compatible original Persona 4 PS2 USA disc image is required. This is an early alpha, not a complete-game certification.
 >
 > [Installation guide](docs/installation.md) · [Windows builder](docs/windows-builder.md) · [Release notes](docs/releases/v0.1.0-alpha.1.md) · [Known issues](docs/known-issues.md)
 
@@ -35,7 +36,7 @@ The goal is to preserve the original game's atmosphere, mechanics and visual ide
 - **Custom PSP presentation:** project-specific XMB title and artwork, with local appearance customization in the experimental Windows preparation tool.
 - **Graphics and performance:** ongoing renderer, texture, effect, memory and frame-pacing improvements, with an emphasis on preserving visual quality.
 - **Stability and testing:** iterative hardware and PPSSPP testing, crash investigation, save/load checks and regression fixes.
-- **Windows preparation:** private builder previews have been used to create installations locally from an original PS2 ISO. Release-specific builder and hardware validation remain in progress.
+- **Windows preparation:** the Preview.9 preparation path has passed Full installation and Update checks on Windows x64, with a matching b651 native runtime. Exact public package identity must match the release asset and its checksum.
 
 The first alpha is not yet a certified complete playthrough. Some graphical glitches, performance drops and stability issues remain under investigation.
 
@@ -61,7 +62,7 @@ A selection of screenshots from development builds, showing the widescreen UI, e
 
 The Windows preparation tool builds the PSP runtime and prepares game resources locally from your own legally obtained, compatible **Persona 4 (PS2, USA) ISO**. It is not a downloadable copy of the game.
 
-**Download status:** no public Alpha 1 Builder asset is available. See the [Alpha 1 notes](docs/releases/v0.1.0-alpha.1.md) for the current package status.
+**Download:** [Alpha 1 release and assets](https://github.com/MeMeNT0xMoRii/persona4-portable-psp/releases/tag/v0.1.0-alpha.1). Use the Windows builder ZIP and its matching checksum when available. GitHub's automatically generated source-code archives are not the Windows builder. If the builder ZIP is absent, a playable download is not available yet. See the [Alpha 1 notes](docs/releases/v0.1.0-alpha.1.md) for verification details.
 
 1. Extract the complete approved Windows x64 builder archive to a local PC folder.
 2. Select your compatible original PS2 ISO and a new output folder.
@@ -77,7 +78,7 @@ The verified update mode checks an existing compatible installation and prepares
 
 Encountered a bug, crash, graphical glitch or performance issue? Report it and help improve Persona4 PORTABLE.
 
-[Reporting guide](docs/reporting.md) · [Issue forms](https://github.com/MeMeNT0xMoRii/persona4-portable-psp/issues/new/choose) · [Known issues](docs/known-issues.md). Public feedback opens when the repository is released.
+[Reporting guide](docs/reporting.md) · [Issue forms](https://github.com/MeMeNT0xMoRii/persona4-portable-psp/issues/new/choose) · [Known issues](docs/known-issues.md).
 
 ### Compatibility
 
@@ -87,20 +88,19 @@ Encountered a bug, crash, graphical glitch or performance issue? Report it and h
 | PSP-3000 | Earlier builds tested on real hardware; device-specific Alpha 1 coverage was not reported |
 | PSP-2000 | 64 MB target platform; release-specific compatibility not established |
 | PSP-1000 | 32 MB RAM; not an initial supported target |
-| PPSSPP | Used for development and debugging; release-specific tested configuration pending |
-| Windows x64 | Packaged builder UI, Full installation and update verified on the staging Windows host |
+| PPSSPP | Preview.9 Full output checked in PPSSPP 1.20.4 on Windows (boot, opening movies, Load and Entrance Hall) |
+| Windows x64 | Packaged builder UI, Full installation and Update verified on a development Windows host; broader host compatibility untested |
 
 See [compatibility and testing scope](docs/compatibility.md). No complete playthrough or fixed frame rate is guaranteed.
 
 ## Roadmap
 
-### First public alpha
+### Alpha 1 development milestones
 
-- Stabilize the runtime and address release-critical crashes and progression issues.
-- Preserve the original game's look and improve widescreen UI fidelity.
-- Continue graphics and performance optimization on actual PSP hardware.
-- Complete and validate the Windows builder, installation process and custom XMB options.
-- Prepare clear documentation, known issues and a straightforward feedback workflow.
+- Widescreen adaptations and PSP-specific menus, navigation and save/load presentation.
+- Targeted Castle transition stability fixes retained in b651; readable 6F label and improved footstep timing.
+- Local Windows source-build preparation with Full installation, compatible Update and customizable XMB artwork.
+- Hardware testing, documented limitations and a public issue-reporting workflow.
 
 ### Planned improvements after the first alpha
 
@@ -118,7 +118,7 @@ These are plans or research directions, not features of the current build. Feasi
 
 ## Help improve Persona4 PORTABLE
 
-This is an early alpha project. Encountered a bug, crash, graphical issue or performance problem? Please report it when feedback channels open. Your feedback helps shape future builds.
+This is an early alpha project. Encountered a bug, crash, graphical issue or performance problem? Please report it through GitHub Issues. Your feedback helps shape future builds.
 
 The [reporting guide](docs/reporting.md) and [issue forms](https://github.com/MeMeNT0xMoRii/persona4-portable-psp/issues/new/choose) are prepared. Check [known issues](docs/known-issues.md) before reporting. Useful reports identify the build, PSP model or emulator configuration, location, reproduction steps and any measured performance. Never upload original game files, personal saves, raw logs or private information.
 
@@ -129,13 +129,13 @@ The [reporting guide](docs/reporting.md) and [issue forms](https://github.com/Me
 - [PSPDEV / PSPSDK](https://github.com/pspdev/pspsdk) — the PSP development toolchain and SDK.
 - [MeMeNT0xMoRii / original development fork](https://github.com/MeMeNT0xMoRii/persona4-portable) — project direction, custom presentation, widescreen adaptation, debugging, QA and further development.
 
-Development is substantially AI-assisted, with hands-on hardware testing, reference comparisons, visual design and project decisions led by the maintainer. See [Credits](CREDITS.md), [license scope](LICENSE.md) and [third-party notices](THIRD_PARTY.md). The exact distribution inventory must be completed for the final package.
+Development is substantially AI-assisted, with hands-on hardware testing, reference comparisons, visual design and project decisions led by the maintainer. See [Credits](CREDITS.md), [license scope](LICENSE.md) and [third-party notices](THIRD_PARTY.md). The exact distribution inventory must match the actual downloadable package.
 
 ## Rights and distribution
 
 Persona4 PORTABLE is an unofficial, non-commercial fan project and is not affiliated with or endorsed by Atlus, Sega or Sony. Persona 4 and its associated content belong to their respective rights holders.
 
-No original game ISO, prebuilt game executable, extracted resources or private saves are distributed here. The intended source-build approach requires the user's own compatible disc image. Source and third-party redistribution rights are being reviewed separately. See [distribution policy](docs/distribution.md).
+The intended distribution is a local preparation utility, not a copy of the game. Do not redistribute an original game ISO, generated game executable, extracted game resources or private saves. Source and third-party redistribution rights require separate verification. See [distribution policy](docs/distribution.md).
 
 
 ## Project resources

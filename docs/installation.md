@@ -1,6 +1,6 @@
 # Installation — Persona4 PORTABLE Alpha 1
 
-**v0.1.0-alpha.1 candidate.** This guide applies to the staged Windows x64 builder. See the [release notes](releases/v0.1.0-alpha.1.md) for candidate identity, verification scope and download availability.
+**v0.1.0-alpha.1 (b651).** This guide describes the tested Preview.9 Windows x64 preparation workflow. See the [release notes](releases/v0.1.0-alpha.1.md) for verification scope and download availability.
 
 ## What you need
 
@@ -11,7 +11,7 @@
 
 ## Full installation
 
-1. The [release notes](releases/v0.1.0-alpha.1.md) record whether the Windows builder ZIP and its SHA-256 are available. The [release page](https://github.com/MeMeNT0xMoRii/persona4-portable-psp/releases) will host any published download.
+1. Open the [Alpha 1 release](https://github.com/MeMeNT0xMoRii/persona4-portable-psp/releases/tag/v0.1.0-alpha.1) and use the Windows builder ZIP and matching SHA-256 checksum under Assets when available. If no builder ZIP is listed, do not download the automatically generated Source code archives as a substitute.
 2. Check the ZIP's SHA-256 with PowerShell: `Get-FileHash -Algorithm SHA256 -LiteralPath 'path-to-downloaded-builder.zip'`. Compare the complete digest with the published checksum from the release. A checksum confirms identity, not that unknown software is trustworthy. Do not bypass security warnings.
 3. Extract the complete ZIP to a local Windows folder. Keep the executable, companion directories, helpers and source inputs together as supplied. Do not run only an EXE extracted in isolation.
 4. Open **Persona4 PORTABLE Builder.exe**. Choose **Full installation**, select the compatible ISO and a new local PC output folder. Do not build directly onto the PSP.
@@ -27,4 +27,4 @@ Use a separate fresh folder or keep an independent backup before installing a ne
 
 ## PPSSPP
 
-Use an isolated emulator profile and the complete generated installation, not an EBOOT alone. Select the local EBOOT from the generated P4P folder (or place the complete folder in the emulator's configured memory-stick GAME directory). Use the actual tested version/settings listed in compatibility after validation. Emulator results do not guarantee real PSP behavior.
+Use an isolated emulator profile and the complete generated installation, not an EBOOT alone. Select the local EBOOT from the generated P4P folder (or place the complete folder in the emulator's configured memory-stick GAME directory). See the actual tested version and scope in [compatibility](compatibility.md). Emulator results do not guarantee real PSP behavior.

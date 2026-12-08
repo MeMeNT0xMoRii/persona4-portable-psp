@@ -1,6 +1,6 @@
 # Windows builder
 
-The current private Alpha 1 candidate is **0.1.0-preview.9** for Windows x64. Start **Persona4 PORTABLE Builder.exe** from the fully extracted package. It builds runtime **b651** and prepares resources locally from your own compatible Persona 4 PS2 USA ISO (SLUS-21782). See the [release notes](releases/v0.1.0-alpha.1.md) for download status.
+Alpha 1 uses the tested **0.1.0-preview.9** preparation path for Windows x64. Start **Persona4 PORTABLE Builder.exe** from the fully extracted package. It builds runtime **b651** and prepares resources locally from your own compatible Persona 4 PS2 USA ISO (SLUS-21782). See the [release notes](releases/v0.1.0-alpha.1.md) and [release assets](https://github.com/MeMeNT0xMoRii/persona4-portable-psp/releases/tag/v0.1.0-alpha.1) for the actual downloadable package. The exact visual branding may vary with the package; verify its identity using the matching checksum.
 
 ## Build and update
 
