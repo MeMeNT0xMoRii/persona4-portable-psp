@@ -14,6 +14,6 @@ This inventory describes the **0.1.0-preview.9** Windows builder candidate. It r
 | Pillow 12.3.0 and bundled codecs | Image processing. Retain the component and codec notices. | [Pillow](https://github.com/python-pillow/Pillow) |
 | meshoptimizer v0.25 and linked compiler runtime | Host geometry helper. Preserve the MIT notice and verify coverage of the GCC runtime exception against the actual build. | [meshoptimizer](https://github.com/zeux/meshoptimizer/tree/v0.25), [GCC Runtime Library Exception](https://www.gnu.org/licenses/gcc-exception-3.1.html) |
 | Windows runtime, OpenSSL, and other packaged libraries | The frozen application carries additional DLLs. Verify origin, redistribution terms and notices against the exact archive. | [Microsoft C++ runtime deployment](https://learn.microsoft.com/en-us/cpp/windows/redistributing-visual-cpp-files), [OpenSSL](https://www.openssl.org/) |
-| Banner, gallery, XMB and Windows artwork | Review display, redistribution and historical revisions individually. The project source license does not extend to artwork. | Respective rights holders |
+| Banner, Windows icon and XMB defaults | Independently drawn P4P graphics based on geometric shapes and standard typesetting. The gallery preserves gameplay captures separately. Inherited logos and illustrations are outside this artwork scope. | Project artwork and packaged Builder captures |
 
 Original game binaries, extracted assets, generated game data and user saves remain local. See [license scope](LICENSE.md) and [distribution policy](docs/distribution.md).

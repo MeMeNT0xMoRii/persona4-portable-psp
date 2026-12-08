@@ -4,7 +4,7 @@
 
 <h1 align="center">Persona4 PORTABLE</h1>
 <p align="center">
-  <strong>An experimental native port of the original PlayStation 2 version of Persona 4 for the PlayStation Portable.</strong>
+  <strong>An unofficial, non-commercial fan project bringing the original PlayStation 2 version of Persona 4 to the PlayStation Portable.</strong>
 </p>
 <p align="center">
   <a href="#about-the-project">About</a> ·
@@ -16,7 +16,7 @@
   <a href="#credits">Credits</a>
 </p>
 
-> **Alpha 1 — v0.1.0-alpha.1 in private staging.** The owner accepted b651 after a PSP playtest through May in the in-game calendar with no crash or progression blocker. Full installation and Update have passed with Preview.9. The public builder download is pending clearance for required build inputs and artwork. A compatible original Persona 4 PS2 USA disc image is required.
+> **Alpha 1 — v0.1.0-alpha.1 in private staging.** The owner accepted b651 after a PSP playtest through May in the in-game calendar with no crash or progression blocker. Full installation and Update have passed with Preview.9. The public builder download is pending clearance for required build inputs and historical repository assets. A compatible original Persona 4 PS2 USA disc image is required.
 >
 > [Installation guide](docs/installation.md) · [Windows builder](docs/windows-builder.md) · [Release notes](docs/releases/v0.1.0-alpha.1.md) · [Known issues](docs/known-issues.md)
 
@@ -45,16 +45,15 @@ The project aims for stable **30 FPS** on original PSP hardware, with **20–30 
 
 ## Screenshots
 
-A selection of screenshots from development builds, showing the custom PSP XMB, widescreen UI, exploration, battles and Persona fusion. These images illustrate the project's current direction; they do not represent a certified final release.
+A selection of screenshots from development builds, showing the widescreen UI, exploration, battles and Persona fusion. These images illustrate the project's current direction; they do not represent a certified final release.
 
 | | |
 | --- | --- |
-| ![Custom Persona 4 PSP XMB presentation](assets/screenshots/01-xmb.webp)<br>**PSP XMB**<br>Custom icon, background and game information panel | ![Daily life / Dialogue](assets/screenshots/02-school-dialogue.webp)<br>**Daily life / Dialogue**<br>Yasogami classroom — Dialogue box and character portrait |
-| ![Town exploration](assets/screenshots/03-shopping-district.webp)<br>**Town exploration**<br>Shopping District, North — Town scenery and field HUD | ![Camp / Persona menu](assets/screenshots/04-camp-persona.webp)<br>**Camp / Persona menu**<br>Persona status — Artwork, stats, affinities and skills |
-| ![Dungeon exploration](assets/screenshots/05-dungeon-map.webp)<br>**Dungeon exploration**<br>Yukiko's Castle 1F — Dungeon navigation and minimap | ![Battle / Command menu](assets/screenshots/06-battle-menu.webp)<br>**Battle / Command menu**<br>Battle commands — Party status and enemy encounter |
-| ![Velvet Room / Fusion](assets/screenshots/07-velvet-fusion.webp)<br>**Velvet Room / Fusion**<br>Fusion result — Persona stats, skills and Social Link EXP bonus | ![Social Stats](assets/screenshots/08-social-stats.webp)<br>**Social Stats**<br>Character status — Five social stats and radar chart |
-| ![Dungeon Navigator](assets/screenshots/09-dungeon-navigator.webp)<br>**Dungeon Navigator**<br>Rise — Party interaction and navigator dialogue | ![Social Links](assets/screenshots/10-social-links.webp)<br>**Social Links**<br>Investigation Team — Arcana, rank and character details |
-| ![Shuffle Time](assets/screenshots/11-shuffle-time.webp)<br>**Shuffle Time**<br>Post-battle card selection | ![Battle Action](assets/screenshots/12-battle-action.webp)<br>**Battle Action**<br>Persona attack animation and battle effects |
+| ![Daily life / Dialogue](assets/screenshots/02-school-dialogue.webp)<br>**Daily life / Dialogue**<br>Yasogami classroom — Dialogue box and character portrait | ![Town exploration](assets/screenshots/03-shopping-district.webp)<br>**Town exploration**<br>Shopping District, North — Town scenery and field HUD |
+| ![Camp / Persona menu](assets/screenshots/04-camp-persona.webp)<br>**Camp / Persona menu**<br>Persona status — Artwork, stats, affinities and skills | ![Dungeon exploration](assets/screenshots/05-dungeon-map.webp)<br>**Dungeon exploration**<br>Yukiko's Castle 1F — Dungeon navigation and minimap |
+| ![Battle / Command menu](assets/screenshots/06-battle-menu.webp)<br>**Battle / Command menu**<br>Battle commands — Party status and enemy encounter | ![Velvet Room / Fusion](assets/screenshots/07-velvet-fusion.webp)<br>**Velvet Room / Fusion**<br>Fusion result — Persona stats, skills and Social Link EXP bonus |
+| ![Social Stats](assets/screenshots/08-social-stats.webp)<br>**Social Stats**<br>Character status — Five social stats and radar chart | ![Dungeon Navigator](assets/screenshots/09-dungeon-navigator.webp)<br>**Dungeon Navigator**<br>Rise — Party interaction and navigator dialogue |
+| ![Social Links](assets/screenshots/10-social-links.webp)<br>**Social Links**<br>Investigation Team — Arcana, rank and character details | ![Battle Action](assets/screenshots/12-battle-action.webp)<br>**Battle Action**<br>Persona attack animation and battle effects |
 
 [Detailed screenshot capture checklist](docs/screenshot-guide.md) — exact scenes, framing and filenames for the final gallery.
 
@@ -134,7 +133,7 @@ Development is substantially AI-assisted, with hands-on hardware testing, refere
 
 ## Rights and distribution
 
-Persona4 PORTABLE is an unofficial fan project and is not affiliated with or endorsed by Atlus, Sega or Sony. Persona 4 and its associated content belong to their respective rights holders.
+Persona4 PORTABLE is an unofficial, non-commercial fan project and is not affiliated with or endorsed by Atlus, Sega or Sony. Persona 4 and its associated content belong to their respective rights holders.
 
 No original game ISO, prebuilt game executable, extracted resources or private saves are distributed here. The intended source-build approach requires the user's own compatible disc image. Source and third-party redistribution rights are being reviewed separately. See [distribution policy](docs/distribution.md).
 
