@@ -1,6 +1,7 @@
 name: "Windows builder / installation"
 description: "Report preparation, update, dependency, XMB or installation problems."
 title: "[Builder]: "
+labels: ["bug","builder"]
 body:
   - type: markdown
     attributes:

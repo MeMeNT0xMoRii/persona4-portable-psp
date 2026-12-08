@@ -1,6 +1,7 @@
 name: "Graphics / UI"
 description: "Report a visual glitch, rendering issue or interface problem."
 title: "[Graphics]: "
+labels: ["bug","graphics"]
 body:
   - type: markdown
     attributes:

@@ -1,6 +1,7 @@
 name: "Bug / crash / freeze"
 description: "Report gameplay, audio, save/load, crashes or softlocks."
 title: "[Bug]: "
+labels: ["bug"]
 body:
   - type: markdown
     attributes:

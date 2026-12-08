@@ -1,6 +1,7 @@
 name: "Performance"
 description: "Report low FPS, stutter or slow gameplay."
 title: "[Performance]: "
+labels: ["bug","performance"]
 body:
   - type: markdown
     attributes:

@@ -1,6 +1,7 @@
 name: "Feature request / feedback"
 description: "Suggest a feature or share general usability feedback."
 title: "[Feedback]: "
+labels: ["enhancement"]
 body:
   - type: markdown
     attributes:
