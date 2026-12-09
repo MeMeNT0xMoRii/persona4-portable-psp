@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased — Alpha 2 development
+
+Manual Skill Inheritance, targeted renderer and interface corrections, and performance work are in development. See the [Alpha 2 development preview](docs/alpha2-development-preview.md) for implemented changes, work in progress and test limitations. This is not a released version or a final changelog.
+
 ## v0.1.0-alpha.1 — first public alpha (2026-12-08)
 
 - **Runtime b651** restores the 6F label and improves dungeon footstep timing. It retains b650 Castle transition fixes.

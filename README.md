@@ -9,6 +9,7 @@
 <p align="center">
   <a href="#about-the-project">About</a> ·
   <a href="#screenshots">Screenshots</a> ·
+  <a href="#alpha-2-development-preview">Alpha 2 preview</a> ·
   <a href="https://github.com/MeMeNT0xMoRii/persona4-portable-psp/releases/tag/v0.1.0-alpha.1">Alpha 1 release</a> ·
   <a href="#installation">Installation</a> ·
   <a href="docs/known-issues.md">Known issues</a> ·
@@ -45,6 +46,25 @@ The first alpha is not yet a certified complete playthrough. Some graphical glit
 ### Performance target
 
 The project aims for stable **30 FPS** on original PSP hardware, with **20–30 FPS** as the target range for particularly demanding scenes. These are development targets, not guaranteed frame rates. Emulator results are not treated as PSP hardware benchmarks.
+
+## Alpha 2 development preview
+
+**In development — not included in the currently downloadable Alpha 1.** The next alpha focuses on quality-of-life features, visual accuracy, performance and stability.
+
+### Manual Skill Inheritance
+
+Choose eligible inherited skills yourself during Persona fusion instead of repeatedly rerolling the result. The new selector is integrated into the original fusion flow, with a skill list, descriptions, selection preview, undo and confirmation. Normal and triple fusion have been implemented and exercised in development tests, including saving, reloading and using inherited skills in battle. Support for four-, five- and six-Persona fusion is still being worked on.
+
+### Other development highlights
+
+- Corrected selected rendering issues in Dojima's house and Aiya.
+- Improved weather forecast and day-transition clipping, battle help placement and the Fool Social Link MAX card effect.
+- Targeted rendering, caching and particle-processing optimizations; real PSP performance gains still need comparable measurements.
+- Dialogue fast-forward inspired by Golden is being worked on, alongside further stability and rendering fixes.
+
+[Detailed Alpha 2 development changes and testing status](docs/alpha2-development-preview.md).
+
+No Alpha 2 release date or final feature list has been announced. The existing Alpha 1 download remains unchanged.
 
 ## Screenshots
 
@@ -109,15 +129,15 @@ See [compatibility and testing scope](docs/compatibility.md). No complete playth
 
 | Feature | Direction |
 | --- | --- |
-| Manual skill inheritance | Optional manual selection of eligible inherited skills during Persona fusion |
-| Dialogue fast-forward | A convenient way to advance dialogue more quickly while preserving choices and required input |
+| Manual skill inheritance | Implemented for normal and triple fusion in development builds; larger fusion methods in progress |
+| Dialogue fast-forward | In development; Golden-inspired controls with choices and required input preserved |
 | Movement speed options | Explore optional faster field movement without breaking scripted events or game logic |
 | Further graphics improvements | Improve effects, textures, lighting and rendering accuracy |
 | Performance and stability | Continue optimizing demanding areas, frame pacing, memory use and long-session reliability |
-| PSP-1000 feasibility | Investigate whether a viable 32 MB configuration can be achieved |
+| PSP-1000 feasibility | Separate experimental 32 MB investigation; compatibility not established |
 | Community feedback | Improve bug reporting and usability based on actual player feedback |
 
-These are plans or research directions, not features of the current build. Feasibility, priority and timing depend on development and testing. The original game's behavior remains the reference.
+These are development features, plans or research directions, not additions to the currently published Alpha 1. Feasibility, priority and timing depend on development and testing. The original game's behavior remains the reference.
 
 ## Help improve Persona4 PORTABLE
 
