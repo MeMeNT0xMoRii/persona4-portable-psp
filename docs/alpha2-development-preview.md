@@ -10,6 +10,10 @@ Updated December 9, 2026. **Experimental development progress, not release notes
 - Refined the skill picker layout and native typography, including long names, multi-line descriptions, red selected entries and drawing order under frame skip.
 - Golden and a [PS2 manual skill inheritance mod](https://gamebanana.com/mods/689633) served as visual references.
 
+![Manual Skill Inheritance during triple fusion, showing the skill list and description panel](../assets/screenshots/alpha2-manual-skill-inheritance.webp)
+
+*Alpha 2 development preview — manual skill selection during triple fusion. Not included in the currently downloadable Alpha 1.*
+
 ## Graphics and UI
 
 Development builds include targeted fixes for:

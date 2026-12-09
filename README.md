@@ -55,6 +55,12 @@ The project aims for stable **30 FPS** on original PSP hardware, with **20–30 
 
 Choose eligible inherited skills yourself during Persona fusion instead of repeatedly rerolling the result. The new selector is integrated into the original fusion flow, with a skill list, descriptions, selection preview, undo and confirmation. Normal and triple fusion have been implemented and exercised in development tests, including saving, reloading and using inherited skills in battle. Support for four-, five- and six-Persona fusion is still being worked on.
 
+<p align="center">
+  <a href="docs/alpha2-development-preview.md"><img src="assets/screenshots/alpha2-manual-skill-inheritance.webp" alt="Persona4 PORTABLE manual skill inheritance during triple fusion, with selectable skills and skill descriptions" width="480"></a>
+</p>
+
+*Alpha 2 development preview — manual skill selection during triple fusion. Not included in the currently downloadable Alpha 1.*
+
 ### Other development highlights
 
 - Corrected selected rendering issues in Dojima's house and Aiya.
