@@ -61,12 +61,23 @@ Choose eligible inherited skills yourself during Persona fusion instead of repea
 
 *Alpha 2 development preview — manual skill selection during triple fusion. Not included in the currently downloadable Alpha 1.*
 
+### Dialogue Fast Forward
+
+Golden-inspired dialogue fast-forward is implemented in development builds. The START SKIP prompt indicates readiness; activating fast-forward displays START STOP, green arrows and a rewind-style effect. You can stop fast-forwarding with START, and dialogue choices remain manual. The maintainer confirmed the feature in tested scenes on real PSP hardware (b665). Further polish in b666 includes a wider START prompt, faster local text presentation and a custom rewind sound; final hardware verification is still pending. This is not a global game-speed boost or a movie-skip feature.
+
+| Ready to fast-forward | Fast-forward active |
+| --- | --- |
+| ![START SKIP prompt in the Velvet Room](assets/screenshots/alpha2-dialogue-ff-skip.webp) | ![START STOP prompt, green arrows and rewind effect in the Velvet Room](assets/screenshots/alpha2-dialogue-ff-stop.webp) |
+| START SKIP — ready, normal playback | START STOP — active, with a visual rewind effect |
+
+*Alpha 2 development screenshots. Not included in the currently downloadable Alpha 1.*
+
 ### Other development highlights
 
 - Corrected selected rendering issues in Dojima's house and Aiya.
 - Improved weather forecast and day-transition clipping, battle help placement and the Fool Social Link MAX card effect.
 - Targeted rendering, caching and particle-processing optimizations; real PSP performance gains still need comparable measurements.
-- Dialogue fast-forward inspired by Golden is being worked on, alongside further stability and rendering fixes.
+- Further stability and rendering fixes remain under development.
 
 [Detailed Alpha 2 development changes and testing status](docs/alpha2-development-preview.md).
 
@@ -136,7 +147,7 @@ See [compatibility and testing scope](docs/compatibility.md). No complete playth
 | Feature | Direction |
 | --- | --- |
 | Manual skill inheritance | Implemented for normal and triple fusion in development builds; larger fusion methods in progress |
-| Dialogue fast-forward | In development; Golden-inspired controls with choices and required input preserved |
+| Dialogue fast-forward | Implemented in development builds; tested on real PSP in selected scenes, final polish under verification |
 | Movement speed options | Explore optional faster field movement without breaking scripted events or game logic |
 | Further graphics improvements | Improve effects, textures, lighting and rendering accuracy |
 | Performance and stability | Continue optimizing demanding areas, frame pacing, memory use and long-session reliability |

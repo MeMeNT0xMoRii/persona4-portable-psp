@@ -1,6 +1,6 @@
 # Alpha 2 — development preview
 
-Updated December 9, 2026. **Experimental development progress, not release notes for an available build.** The latest public download is [Alpha 1](https://github.com/MeMeNT0xMoRii/persona4-portable-psp/releases/tag/v0.1.0-alpha.1). The changes below are recorded from the Alpha 2 development work through the current tested development build, b660. They may change before release; further testing is underway.
+Updated December 11, 2026 (dialogue fast-forward update). **Experimental development progress, not release notes for an available build.** The latest public download is [Alpha 1](https://github.com/MeMeNT0xMoRii/persona4-portable-psp/releases/tag/v0.1.0-alpha.1). The earlier graphics and fusion summary covers development through b660; the dialogue fast-forward update below incorporates the b665 hardware feedback and b666 polish review. They may change before release; further testing is underway.
 
 ## Quality of life
 
@@ -13,6 +13,20 @@ Updated December 9, 2026. **Experimental development progress, not release notes
 ![Manual Skill Inheritance during triple fusion, showing the skill list and description panel](../assets/screenshots/alpha2-manual-skill-inheritance.webp)
 
 *Alpha 2 development preview — manual skill selection during triple fusion. Not included in the currently downloadable Alpha 1.*
+
+### Dialogue Fast Forward
+
+- Golden-inspired START SKIP readiness and START STOP active indicators, green arrows and horizontal rewind-style visual effect. Arming alone does not speed up normal playback.
+- Active fast-forward can be stopped with START; dialogue choices still require manual input. Selected scenes were confirmed working by the maintainer on real PSP hardware in b665.
+- The b666 development review supports a wider START glyph, a faster local text-opening phase and shorter text row pauses, plus a custom rewind sound with normal audio restoration in tested states. The final build's audible sound and behavior on PSP still require confirmation.
+- Native camera, character animation and event timelines are not globally accelerated. Full Golden speed parity, movie skipping and complete hardware coverage are not claimed. Final standalone builder validation and release acceptance remain open.
+
+| Ready to fast-forward | Fast-forward active |
+| --- | --- |
+| ![START SKIP prompt in the Velvet Room](../assets/screenshots/alpha2-dialogue-ff-skip.webp) | ![START STOP prompt, green arrows and rewind effect in the Velvet Room](../assets/screenshots/alpha2-dialogue-ff-stop.webp) |
+| START SKIP — ready, normal playback | START STOP — active, with a visual rewind effect |
+
+*Alpha 2 development screenshots. Not included in the currently downloadable Alpha 1.*
 
 ## Graphics and UI
 
@@ -35,7 +49,7 @@ Development builds include targeted fixes for:
 ## Work still in progress
 
 - Extend manual inheritance to four-, five- and six-Persona fusion, with complete confirmation, material consumption and save/reload checks.
-- Golden-inspired dialogue fast-forward with explicit start/stop controls and manual choices; not yet confirmed as implemented.
+- Final dialogue fast-forward verification on the selected release build, including audible rewind sound, audio restoration and choice/stop behavior on PSP.
 - Further navigator portraits and low-HP prompts, minimap visibility, weather, fusion effects, battle ground and Persona effects, lighting, scene occlusion and other remaining rendering/UI issues.
 - More performance and stability work, followed by final hardware and Windows builder validation.
 - Optional faster movement remains a future direction, not a confirmed Alpha 2 feature.
