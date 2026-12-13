@@ -1,12 +1,12 @@
 # Alpha 2 — development preview
 
-Updated December 11, 2026 (dialogue fast-forward update). **Experimental development progress, not release notes for an available build.** The latest public download is [Alpha 1](https://github.com/MeMeNT0xMoRii/persona4-portable-psp/releases/tag/v0.1.0-alpha.1). The earlier graphics and fusion summary covers development through b660; the dialogue fast-forward update below incorporates the b665 hardware feedback and b666 polish review. They may change before release; further testing is underway.
+Updated December 13, 2026 (b669 and Builder-015 acceptance candidate). **Experimental development progress, not release notes for an available build.** The latest public download is [Alpha 1](https://github.com/MeMeNT0xMoRii/persona4-portable-psp/releases/tag/v0.1.0-alpha.1). The summary incorporates development work through b669 and the latest Windows builder. The maintainer's own Full installation and final PSP acceptance are pending. These are not final release notes.
 
 ## Quality of life
 
-- Manual Skill Inheritance for supported normal (two-Persona) and triple fusions: choose eligible skills within the game's inheritance quota rather than rerolling the result.
+- Manual Skill Inheritance for all five standard fusion methods: Normal (two Personas), Triangle, Cross, Pentagon and Hexagon. Choose eligible skills within the game's inheritance quota rather than rerolling the result.
 - Integrated with Igor's native dialogue and confirmation flow; selected skills appear in the result preview. Scrollable candidate list, skill descriptions, undo/cancel and optional help.
-- Preserved the native material consumption, rank bonus, level-up and result handling in the tested paths. Normal and triple fusions, selected skills surviving save/reload and inherited skill use in battle have been exercised in PPSSPP. Hardware playtest logs also record normal and triple selection commits and successful save/load operations; final all-method validation remains open.
+- Preserved native material consumption, rank bonus, level-up and result handling. All five standard methods were exercised in b662 PPSSPP development tests, including selection, confirmation and save/reload; inherited skill use in battle was checked in selected earlier cases. Hardware playtest logs record normal and triple commits. Final b669 hardware coverage and accident/special cases are not fully established.
 - Refined the skill picker layout and native typography, including long names, multi-line descriptions, red selected entries and drawing order under frame skip.
 - Golden and a [PS2 manual skill inheritance mod](https://gamebanana.com/mods/689633) served as visual references.
 
@@ -16,17 +16,18 @@ Updated December 11, 2026 (dialogue fast-forward update). **Experimental develop
 
 ### Dialogue Fast Forward
 
-- Golden-inspired START SKIP readiness and START STOP active indicators, green arrows and horizontal rewind-style visual effect. Arming alone does not speed up normal playback.
-- Active fast-forward can be stopped with START; dialogue choices still require manual input. Selected scenes were confirmed working by the maintainer on real PSP hardware in b665.
-- The b666 development review supports a wider START glyph, a faster local text-opening phase and shorter text row pauses, plus a custom rewind sound with normal audio restoration in tested states. The final build's audible sound and behavior on PSP still require confirmation.
-- Native camera, character animation and event timelines are not globally accelerated. Full Golden speed parity, movie skipping and complete hardware coverage are not claimed. Final standalone builder validation and release acceptance remain open.
+- Golden-inspired START SKIP readiness and START STOP active indicators, revised glyphs, Rush-style four-arrow animation and horizontal rewind effect. Arming alone does not speed up normal playback.
+- START can stop and reactivate fast-forward while a dialogue choice is open. Choices, name entry and mandatory confirmations remain manual. Earlier b665 behavior was confirmed in selected PSP scenes; b669 and its packaged Full output were exercised in PPSSPP.
+- Faster text reveal/opening and shorter local row waits; automatic advancement in supported dialogue. A custom rewind sound replaces the normal mix while active, including manual-choice pauses, and the normal mix returns on stop/end.
+- Additional story timeline, camera and character animation acceleration was reverted for b669 to preserve normal animation timing. No global timescale, complete Golden speed parity, new FMV skip or hardware FPS gain is claimed.
+- The final b669 hardware and builder acceptance remains pending.
 
 | Ready to fast-forward | Fast-forward active |
 | --- | --- |
 | ![START SKIP prompt in the Velvet Room](../assets/screenshots/alpha2-dialogue-ff-skip.webp) | ![START STOP prompt, green arrows and rewind effect in the Velvet Room](../assets/screenshots/alpha2-dialogue-ff-stop.webp) |
 | START SKIP — ready, normal playback | START STOP — active, with a visual rewind effect |
 
-*Alpha 2 development screenshots. Not included in the currently downloadable Alpha 1.*
+*Earlier Alpha 2 development screenshots — the b669 interface has since been refined. Not included in the currently downloadable Alpha 1.*
 
 ## Graphics and UI
 
@@ -37,6 +38,7 @@ Development builds include targeted fixes for:
 - TV weekly weather forecast mixed-symbol clipping and selected weather-icon edges; clipping during an animated day transition. Some other weather phases still need corrections.
 - Missing animated shine on the Fool Social Link MAX card, retaining the behavior of other cards in tested views.
 - Battle item and skill help placement in the tested encounter.
+- Targeted Camp minimap visibility correction (enemy point verified), Battle Navigator layout changes and additional Dojima scene and weather clipping fixes. Not all affected navigator or rendering phases have been verified.
 
 ## Performance and stability
 
@@ -46,10 +48,17 @@ Development builds include targeted fixes for:
 - Existing Alpha 1 stability safeguards remain part of the development baseline. Selected field, battle, fusion and save/load paths were exercised; a recent hardware log includes a memory guard event that is being investigated.
 - Emulator measurements demonstrate reductions in specific operations, not a confirmed increase in PSP FPS. No new fixed frame-rate promise.
 
+## Updated Windows builder
+
+- Standalone Windows x64 preparation with a compatible original USA PS2 ISO and internet access for pinned dependency downloads. Development Full/Update checks reproduced the b669 native runtime with empty native/UI caches; validated gameplay media caches were reused. A fully cold media build and a separate PC are not yet established.
+- Full and compatible Alpha 1 Update, verified resources and preservation of additional save/configuration files in the tested update copies.
+- Restored familiar TV-themed Windows design and optional ISO-generated XMB animated icon with matching original audio. PIC0 and animation can be selected independently; custom XMB artwork is supported.
+- Final personal Full build and PSP XMB playback are still being checked.
+
 ## Work still in progress
 
-- Extend manual inheritance to four-, five- and six-Persona fusion, with complete confirmation, material consumption and save/reload checks.
-- Final dialogue fast-forward verification on the selected release build, including audible rewind sound, audio restoration and choice/stop behavior on PSP.
+- Final hardware checks of manual inheritance and dialogue fast-forward, including audio, choices and normal character motion.
+- Evaluation of historical save/storage and heap-guard concerns. Save/exit write safeguards have been strengthened and tested in isolated emulator profiles, but the original incidents have not been proven resolved.
 - Further navigator portraits and low-HP prompts, minimap visibility, weather, fusion effects, battle ground and Persona effects, lighting, scene occlusion and other remaining rendering/UI issues.
 - More performance and stability work, followed by final hardware and Windows builder validation.
 - Optional faster movement remains a future direction, not a confirmed Alpha 2 feature.

@@ -49,11 +49,11 @@ The project aims for stable **30 FPS** on original PSP hardware, with **20–30 
 
 ## Alpha 2 development preview
 
-**In development — not included in the currently downloadable Alpha 1.** The next alpha focuses on quality-of-life features, visual accuracy, performance and stability.
+**Alpha 2 is in private pre-release testing — not included in the currently downloadable Alpha 1.** Runtime b669 and its updated Windows builder have completed development build checks. The maintainer is now preparing a fresh installation for real PSP testing. The next alpha focuses on quality-of-life features, visual accuracy, performance and stability; release acceptance is still pending.
 
 ### Manual Skill Inheritance
 
-Choose eligible inherited skills yourself during Persona fusion instead of repeatedly rerolling the result. The new selector is integrated into the original fusion flow, with a skill list, descriptions, selection preview, undo and confirmation. Normal and triple fusion have been implemented and exercised in development tests, including saving, reloading and using inherited skills in battle. Support for four-, five- and six-Persona fusion is still being worked on.
+Choose eligible inherited skills yourself during Persona fusion instead of repeatedly rerolling the result. The new selector is integrated into the original fusion flow, with a skill list, descriptions, selection preview, undo and confirmation. All five standard fusion methods (Normal, Triangle, Cross, Pentagon and Hexagon) have manual inheritance support. Development tests exercised each method, including confirmation, material consumption and save/reload; final hardware coverage remains limited.
 
 <p align="center">
   <a href="docs/alpha2-development-preview.md"><img src="assets/screenshots/alpha2-manual-skill-inheritance.webp" alt="Persona4 PORTABLE manual skill inheritance during triple fusion, with selectable skills and skill descriptions" width="480"></a>
@@ -63,25 +63,26 @@ Choose eligible inherited skills yourself during Persona fusion instead of repea
 
 ### Dialogue Fast Forward
 
-Golden-inspired dialogue fast-forward is implemented in development builds. The START SKIP prompt indicates readiness; activating fast-forward displays START STOP, green arrows and a rewind-style effect. You can stop fast-forwarding with START, and dialogue choices remain manual. The maintainer confirmed the feature in tested scenes on real PSP hardware (b665). Further polish in b666 includes a wider START prompt, faster local text presentation and a custom rewind sound; final hardware verification is still pending. This is not a global game-speed boost or a movie-skip feature.
+Golden-inspired dialogue fast-forward is implemented in development builds. The START SKIP prompt indicates readiness; activating fast-forward displays START STOP, arrows and a rewind-style effect. You can stop fast-forwarding with START, and dialogue choices remain manual. The maintainer confirmed earlier versions in selected real PSP scenes. The b669 candidate adds revised START/SKIP/STOP graphics, a Rush-style four-arrow animation, start/stop and reactivation during manual choices, and a custom rewind sound while active. Normal audio returns when stopped. Text is accelerated, but camera and character animation timing remain at normal speed to avoid animation regressions. Final b669 hardware verification is pending; this is not a global speed boost or a movie-skip feature.
 
 | Ready to fast-forward | Fast-forward active |
 | --- | --- |
 | ![START SKIP prompt in the Velvet Room](assets/screenshots/alpha2-dialogue-ff-skip.webp) | ![START STOP prompt, green arrows and rewind effect in the Velvet Room](assets/screenshots/alpha2-dialogue-ff-stop.webp) |
 | START SKIP — ready, normal playback | START STOP — active, with a visual rewind effect |
 
-*Alpha 2 development screenshots. Not included in the currently downloadable Alpha 1.*
+*Earlier Alpha 2 development screenshots — the b669 interface has since been refined. Not included in the currently downloadable Alpha 1.*
 
 ### Other development highlights
 
 - Corrected selected rendering issues in Dojima's house and Aiya.
 - Improved weather forecast and day-transition clipping, battle help placement and the Fool Social Link MAX card effect.
 - Targeted rendering, caching and particle-processing optimizations; real PSP performance gains still need comparable measurements.
-- Further stability and rendering fixes remain under development.
+- Additional scene, navigator and Camp minimap corrections; revised save/exit write safeguards. Historical memory/storage concerns still require evaluation.
+- Optional XMB animated icon and matching original audio generated locally from the user's ISO, with independent animation and description controls. The updated builder retains the existing Windows design and customization options.
 
 [Detailed Alpha 2 development changes and testing status](docs/alpha2-development-preview.md).
 
-No Alpha 2 release date or final feature list has been announced. The existing Alpha 1 download remains unchanged.
+Final acceptance and the publication decision are pending; no release date has been announced. The existing Alpha 1 download remains unchanged.
 
 ## Screenshots
 
@@ -146,8 +147,8 @@ See [compatibility and testing scope](docs/compatibility.md). No complete playth
 
 | Feature | Direction |
 | --- | --- |
-| Manual skill inheritance | Implemented for normal and triple fusion in development builds; larger fusion methods in progress |
-| Dialogue fast-forward | Implemented in development builds; tested on real PSP in selected scenes, final polish under verification |
+| Manual skill inheritance | Implemented for all five standard fusion methods; final hardware acceptance pending |
+| Dialogue fast-forward | Implemented with text acceleration, manual choices and revised visuals; final b669 hardware acceptance pending |
 | Movement speed options | Explore optional faster field movement without breaking scripted events or game logic |
 | Further graphics improvements | Improve effects, textures, lighting and rendering accuracy |
 | Performance and stability | Continue optimizing demanding areas, frame pacing, memory use and long-session reliability |
