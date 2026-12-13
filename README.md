@@ -166,7 +166,7 @@ Use the [reporting guide](docs/reporting.md) and [issue forms](https://github.co
 ## Credits
 
 - [dreikk91 / persona4-psp](https://github.com/dreikk91/persona4-psp) — the original PSP port and its contributors; the foundation of this project.
-- [Raikaru / Persona4-Decompilation](https://github.com/Raikaru/Persona4-Decompilation) — the PS2 decompilation and its contributors.
+- [Raikaru / Persona4-Decompilation](https://github.com/Raikaru/Persona4-Decompilation) — the PS2 decompilation and its contributors; their own work is made available under [CC0 1.0 Universal](https://github.com/Raikaru/Persona4-Decompilation/blob/124a0ce167084e106588bdfce8c41844fd7b8916/LICENSE), as clarified in [issue #9](https://github.com/Raikaru/Persona4-Decompilation/issues/9#issuecomment-7676442909).
 - [PSPDEV / PSPSDK](https://github.com/pspdev/pspsdk) — the PSP development toolchain and SDK.
 - [MeMeNT0xMoRii / original development fork](https://github.com/MeMeNT0xMoRii/persona4-portable) — project direction, custom presentation, widescreen adaptation, debugging, QA and further development.
 
@@ -176,7 +176,7 @@ Development is substantially AI-assisted, with hands-on hardware testing, refere
 
 Persona4 PORTABLE is an unofficial, non-commercial fan project and is not affiliated with or endorsed by Atlus, Sega or Sony. Persona 4 and its associated content belong to their respective rights holders.
 
-The intended distribution is a local preparation utility, not a copy of the game. Do not redistribute an original game ISO, generated game executable, extracted game resources or private saves. Source and third-party redistribution rights require separate verification. See [distribution policy](docs/distribution.md).
+The intended distribution is a local preparation utility, not a copy of the game. Do not redistribute an original game ISO, generated game executable, extracted game resources or private saves. On December 13, 2026, Raikaru confirmed that the project's own reconstructed source, tools, configuration and documentation are available under CC0 1.0, including automated pinned downloads and local builds. This does not grant rights to the original game or other third-party material. The exact package and other components still require separate rights and provenance review. See [distribution policy](docs/distribution.md).
 
 
 ## Project resources
