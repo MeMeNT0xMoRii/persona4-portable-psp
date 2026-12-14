@@ -1,6 +1,6 @@
 # Changelog
 
-## v0.1.0-alpha.2 — Alpha 2 — prepared for publication
+## v0.1.0-alpha.2 — Alpha 2 (2026-12-14)
 
 - Manual Skill Inheritance for Normal, Triangle, Cross, Pentagon and Hexagon fusion, with a native-style skill selector, descriptions, undo/cancel and confirmation.
 - Golden-inspired dialogue fast-forward with START/SKIP/STOP, Rush-style four-arrow animation, a custom rewind sound, and start/stop/reactivation during manual dialogue choices.
