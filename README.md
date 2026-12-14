@@ -49,36 +49,39 @@ The project aims for stable **30 FPS** on original PSP hardware, with **20–30 
 
 ## Alpha 2 development preview
 
-**Alpha 2 is in private pre-release testing — not included in the currently downloadable Alpha 1.** Runtime b669 and its updated Windows builder have completed development build checks. The maintainer is now preparing a fresh installation for real PSP testing. The next alpha focuses on quality-of-life features, visual accuracy, performance and stability; release acceptance is still pending.
+**Alpha 2 is in private pre-release testing — not included in the currently downloadable Alpha 1.** Runtime b671 and Builder-017 have completed development checks and the technical review in the tested scope. Personal build and real PSP acceptance remain pending. The next alpha focuses on quality-of-life features, visual accuracy, performance and stability; release acceptance is still pending.
 
 ### Manual Skill Inheritance
 
 Choose eligible inherited skills yourself during Persona fusion instead of repeatedly rerolling the result. The new selector is integrated into the original fusion flow, with a skill list, descriptions, selection preview, undo and confirmation. All five standard fusion methods (Normal, Triangle, Cross, Pentagon and Hexagon) have manual inheritance support. Development tests exercised each method, including confirmation, material consumption and save/reload; final hardware coverage remains limited.
 
-<p align="center">
-  <a href="docs/alpha2-development-preview.md"><img src="assets/screenshots/alpha2-manual-skill-inheritance.webp" alt="Persona4 PORTABLE manual skill inheritance during triple fusion, with selectable skills and skill descriptions" width="480"></a>
-</p>
+| Hexagon Spread — six Personas | Pentagon Spread — five Personas |
+| --- | --- |
+| ![Trumpeter with manually selected skills](assets/screenshots/alpha2-msi-hexagon.webp) | ![Black Frost with manually selected skills](assets/screenshots/alpha2-msi-pentagon.webp) |
+| Choose eligible inherited skills and review their descriptions. | Selected skills appear in the fusion result preview. |
 
-*Alpha 2 development preview — manual skill selection during triple fusion. Not included in the currently downloadable Alpha 1.*
+*Alpha 2 development captures; not part of Alpha 1.*
 
 ### Dialogue Fast Forward
 
-Golden-inspired dialogue fast-forward is implemented in development builds. The START SKIP prompt indicates readiness; activating fast-forward displays START STOP, arrows and a rewind-style effect. You can stop fast-forwarding with START, and dialogue choices remain manual. The maintainer confirmed earlier versions in selected real PSP scenes. The b669 candidate adds revised START/SKIP/STOP graphics, a Rush-style four-arrow animation, start/stop and reactivation during manual choices, and a custom rewind sound while active. Normal audio returns when stopped. Text is accelerated, but camera and character animation timing remain at normal speed to avoid animation regressions. Final b669 hardware verification is pending; this is not a global speed boost or a movie-skip feature.
+Golden-inspired dialogue fast-forward is implemented in development builds. The START SKIP prompt indicates readiness; activating fast-forward displays START STOP, arrows and a rewind-style effect. You can stop fast-forwarding with START, and dialogue choices remain manual. The maintainer confirmed earlier versions in selected real PSP scenes. The b669 candidate adds revised START/SKIP/STOP graphics, a Rush-style four-arrow animation, start/stop and reactivation during manual choices, and a custom rewind sound while active. Normal audio returns when stopped. Text is accelerated, but camera and character animation timing remain at normal speed to avoid animation regressions. Final b671 hardware verification is pending; this is not a global speed boost or a movie-skip feature.
 
 | Ready to fast-forward | Fast-forward active |
 | --- | --- |
-| ![START SKIP prompt in the Velvet Room](assets/screenshots/alpha2-dialogue-ff-skip.webp) | ![START STOP prompt, green arrows and rewind effect in the Velvet Room](assets/screenshots/alpha2-dialogue-ff-stop.webp) |
-| START SKIP — ready, normal playback | START STOP — active, with a visual rewind effect |
+| ![START SKIP prompt in the Velvet Room](assets/screenshots/alpha2-ff-velvet-ready.webp) | ![START STOP and rewind effect in the Velvet Room](assets/screenshots/alpha2-ff-velvet-active.webp) |
+| START SKIP — ready, normal playback | START STOP — active, animated arrows and rewind effect |
 
-*Earlier Alpha 2 development screenshots — the b669 interface has since been refined. Not included in the currently downloadable Alpha 1.*
+*Alpha 2 development captures; not part of Alpha 1.*
+
+[More fast-forward screenshots, including manual dialogue choices](docs/alpha2-development-preview.md#story-scenes-and-manual-choices).
 
 ### Other development highlights
 
 - Corrected selected rendering issues in Dojima's house and Aiya.
 - Improved weather forecast and day-transition clipping, battle help placement and the Fool Social Link MAX card effect.
 - Targeted rendering, caching and particle-processing optimizations; real PSP performance gains still need comparable measurements.
-- Additional scene, navigator and Camp minimap corrections; revised save/exit write safeguards. Historical memory/storage concerns still require evaluation.
-- Optional XMB animated icon and matching original audio generated locally from the user's ISO, with independent animation and description controls. The updated builder retains the existing Windows design and customization options.
+- Additional scene and Camp minimap corrections, restored navigator proportions and natural battle-to-result transitions in selected development tests; revised save/exit write safeguards. Historical memory/storage concerns still require evaluation.
+- Optional XMB animated icon and matching original audio generated locally from the user's ISO, with independent animation and description controls. The updated builder uses a new compact black-and-yellow two-column interface and retains XMB customization. Final artwork and hardware acceptance remain pending.
 
 [Detailed Alpha 2 development changes and testing status](docs/alpha2-development-preview.md).
 
@@ -148,7 +151,7 @@ See [compatibility and testing scope](docs/compatibility.md). No complete playth
 | Feature | Direction |
 | --- | --- |
 | Manual skill inheritance | Implemented for all five standard fusion methods; final hardware acceptance pending |
-| Dialogue fast-forward | Implemented with text acceleration, manual choices and revised visuals; final b669 hardware acceptance pending |
+| Dialogue fast-forward | Implemented with text acceleration, manual choices and revised visuals; final b671 hardware acceptance pending |
 | Movement speed options | Explore optional faster field movement without breaking scripted events or game logic |
 | Further graphics improvements | Improve effects, textures, lighting and rendering accuracy |
 | Performance and stability | Continue optimizing demanding areas, frame pacing, memory use and long-session reliability |

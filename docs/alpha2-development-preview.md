@@ -1,33 +1,49 @@
 # Alpha 2 — development preview
 
-Updated December 13, 2026 (b669 and Builder-015 acceptance candidate). **Experimental development progress, not release notes for an available build.** The latest public download is [Alpha 1](https://github.com/MeMeNT0xMoRii/persona4-portable-psp/releases/tag/v0.1.0-alpha.1). The summary incorporates development work through b669 and the latest Windows builder. The maintainer's own Full installation and final PSP acceptance are pending. These are not final release notes.
+Updated December 14, 2026 (b671 and Builder-017 acceptance candidate). **Experimental development progress, not release notes for an available build.** The latest public download is [Alpha 1](https://github.com/MeMeNT0xMoRii/persona4-portable-psp/releases/tag/v0.1.0-alpha.1). The summary incorporates development work through b671 and Builder-017. The maintainer's own Full installation and final PSP acceptance are pending. These are not final release notes.
 
 ## Quality of life
 
 - Manual Skill Inheritance for all five standard fusion methods: Normal (two Personas), Triangle, Cross, Pentagon and Hexagon. Choose eligible skills within the game's inheritance quota rather than rerolling the result.
 - Integrated with Igor's native dialogue and confirmation flow; selected skills appear in the result preview. Scrollable candidate list, skill descriptions, undo/cancel and optional help.
-- Preserved native material consumption, rank bonus, level-up and result handling. All five standard methods were exercised in b662 PPSSPP development tests, including selection, confirmation and save/reload; inherited skill use in battle was checked in selected earlier cases. Hardware playtest logs record normal and triple commits. Final b669 hardware coverage and accident/special cases are not fully established.
+- Preserved native material consumption, rank bonus, level-up and result handling. All five standard methods were exercised in b662 PPSSPP development tests, including selection, confirmation and save/reload; inherited skill use in battle was checked in selected earlier cases. Hardware playtest logs record normal and triple commits. Final b671 hardware coverage and accident/special cases are not fully established.
 - Refined the skill picker layout and native typography, including long names, multi-line descriptions, red selected entries and drawing order under frame skip.
 - Golden and a [PS2 manual skill inheritance mod](https://gamebanana.com/mods/689633) served as visual references.
 
-![Manual Skill Inheritance during triple fusion, showing the skill list and description panel](../assets/screenshots/alpha2-manual-skill-inheritance.webp)
+| Hexagon Spread — six Personas | Pentagon Spread — five Personas |
+| --- | --- |
+| ![Trumpeter with manually selected skills](../assets/screenshots/alpha2-msi-hexagon.webp) | ![Black Frost with manually selected skills](../assets/screenshots/alpha2-msi-pentagon.webp) |
+| Choose eligible inherited skills and review their descriptions. | Selected skills appear in the fusion result preview. |
 
-*Alpha 2 development preview — manual skill selection during triple fusion. Not included in the currently downloadable Alpha 1.*
+*Alpha 2 development captures; not part of Alpha 1.*
 
 ### Dialogue Fast Forward
 
 - Golden-inspired START SKIP readiness and START STOP active indicators, revised glyphs, Rush-style four-arrow animation and horizontal rewind effect. Arming alone does not speed up normal playback.
-- START can stop and reactivate fast-forward while a dialogue choice is open. Choices, name entry and mandatory confirmations remain manual. Earlier b665 behavior was confirmed in selected PSP scenes; b669 and its packaged Full output were exercised in PPSSPP.
+- START can stop and reactivate fast-forward while a dialogue choice is open. Choices, name entry and mandatory confirmations remain manual. Earlier b665 behavior was confirmed in selected PSP scenes; b669, b671 and the latest packaged Full output were exercised in selected PPSSPP tests.
 - Faster text reveal/opening and shorter local row waits; automatic advancement in supported dialogue. A custom rewind sound replaces the normal mix while active, including manual-choice pauses, and the normal mix returns on stop/end.
 - Additional story timeline, camera and character animation acceleration was reverted for b669 to preserve normal animation timing. No global timescale, complete Golden speed parity, new FMV skip or hardware FPS gain is claimed.
-- The final b669 hardware and builder acceptance remains pending.
+- The final b671 hardware and personal builder acceptance remains pending.
 
 | Ready to fast-forward | Fast-forward active |
 | --- | --- |
-| ![START SKIP prompt in the Velvet Room](../assets/screenshots/alpha2-dialogue-ff-skip.webp) | ![START STOP prompt, green arrows and rewind effect in the Velvet Room](../assets/screenshots/alpha2-dialogue-ff-stop.webp) |
-| START SKIP — ready, normal playback | START STOP — active, with a visual rewind effect |
+| ![START SKIP prompt in the Velvet Room](../assets/screenshots/alpha2-ff-velvet-ready.webp) | ![START STOP and rewind effect in the Velvet Room](../assets/screenshots/alpha2-ff-velvet-active.webp) |
+| START SKIP — ready, normal playback | START STOP — active, animated arrows and rewind effect |
 
-*Earlier Alpha 2 development screenshots — the b669 interface has since been refined. Not included in the currently downloadable Alpha 1.*
+*Alpha 2 development captures; not part of Alpha 1.*
+
+### Story scenes and manual choices
+
+![Fast-forward active during the station arrival sequence](../assets/screenshots/alpha2-ff-station-active.webp)
+
+*Fast-forward indicator during a story scene without an open text box. Normal character and camera timing is retained.*
+
+| Ready at a dialogue choice | Active at a dialogue choice |
+| --- | --- |
+| ![START SKIP during the station dialogue choice](../assets/screenshots/alpha2-ff-choice-ready.webp) | ![START STOP during the station dialogue choice](../assets/screenshots/alpha2-ff-choice-active.webp) |
+| The player can arm fast-forward. | Choices remain visible and require manual input. |
+
+*Alpha 2 development captures; not part of Alpha 1.*
 
 ## Graphics and UI
 
@@ -38,7 +54,7 @@ Development builds include targeted fixes for:
 - TV weekly weather forecast mixed-symbol clipping and selected weather-icon edges; clipping during an animated day transition. Some other weather phases still need corrections.
 - Missing animated shine on the Fool Social Link MAX card, retaining the behavior of other cards in tested views.
 - Battle item and skill help placement in the tested encounter.
-- Targeted Camp minimap visibility correction (enemy point verified), Battle Navigator layout changes and additional Dojima scene and weather clipping fixes. Not all affected navigator or rendering phases have been verified.
+- Targeted Camp minimap visibility correction (enemy point verified), Battle Navigator layout changes and additional Dojima scene and weather clipping fixes. Not all affected navigator or rendering phases have been verified. In b670/b671 the navigator callback and compact portrait/ring proportions were corrected; selected natural Shadow encounters reached Result and field return in PPSSPP. Final PSP confirmation remains pending.
 
 ## Performance and stability
 
@@ -50,9 +66,9 @@ Development builds include targeted fixes for:
 
 ## Updated Windows builder
 
-- Standalone Windows x64 preparation with a compatible original USA PS2 ISO and internet access for pinned dependency downloads. Development Full/Update checks reproduced the b669 native runtime with empty native/UI caches; validated gameplay media caches were reused. A fully cold media build and a separate PC are not yet established.
+- Standalone Windows x64 preparation with a compatible original USA PS2 ISO and internet access for pinned dependency downloads. Development Full/Update checks reproduced the b671 native payload with an empty native/XMB/tool cache in the first GUI-action test, followed by a Unicode-path Full with validated cache; gameplay media caches were reused. A fully cold media build and a separate PC are not yet established.
 - Full and compatible Alpha 1 Update, verified resources and preservation of additional save/configuration files in the tested update copies.
-- Restored familiar TV-themed Windows design and optional ISO-generated XMB animated icon with matching original audio. PIC0 and animation can be selected independently; custom XMB artwork is supported.
+- Redesigned black-and-yellow two-column Windows interface, preserving the XMB preview and customization; optional ISO-generated XMB animated icon with matching original audio. PIC0 and animation can be selected independently; custom XMB artwork is supported.
 - Final personal Full build and PSP XMB playback are still being checked.
 
 ## Work still in progress

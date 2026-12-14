@@ -2,7 +2,7 @@
 
 ## Unreleased — Alpha 2 development
 
-The b669 / Builder-015 private acceptance candidate includes Manual Skill Inheritance for all five standard fusion methods, Golden-inspired dialogue fast-forward, targeted renderer and interface corrections, performance and save/exit safety work, and optional ISO-generated animated XMB media. Personal Full installation and PSP acceptance are pending. See the [Alpha 2 development preview](docs/alpha2-development-preview.md) for implemented changes, work in progress and test limitations. This is not a released version or a final changelog.
+The b671 / Builder-017 private acceptance candidate includes Manual Skill Inheritance for all five standard fusion methods, Golden-inspired dialogue fast-forward, targeted renderer and interface corrections, performance and save/exit safety work, a redesigned Windows interface, restored navigator presentation and optional ISO-generated animated XMB media. Personal Full installation and PSP acceptance are pending. See the [Alpha 2 development preview](docs/alpha2-development-preview.md) for implemented changes, work in progress and test limitations. This is not a released version or a final changelog.
 
 ## v0.1.0-alpha.1 — first public alpha (2026-12-08)
 
