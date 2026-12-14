@@ -10,4 +10,4 @@ Raikaru's own decompilation-project contributions are now expressly available un
 
 The local source-build method requires a compatible legally obtained original ISO. Local compilation does not settle rights for underlying code, derived material or bundled tools. Review the exact release archive and the right to publish all repository media and reachable history; public visibility does not establish permission. Preserve attribution; seek applicable permission or qualified legal review if necessary.
 
-This page does not certify that the Alpha 1 package, gallery or repository history is cleared for publication.
+This page does not certify that every Alpha 1 or Alpha 2 package component, gallery image or repository history entry is cleared for publication.

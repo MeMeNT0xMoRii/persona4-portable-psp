@@ -1,8 +1,17 @@
 # Changelog
 
-## Unreleased — Alpha 2 development
+## v0.1.0-alpha.2 — Alpha 2 — prepared for publication
 
-The b671 / Builder-017 private acceptance candidate includes Manual Skill Inheritance for all five standard fusion methods, Golden-inspired dialogue fast-forward, targeted renderer and interface corrections, performance and save/exit safety work, a redesigned Windows interface, restored navigator presentation and optional ISO-generated animated XMB media. Personal Full installation and PSP acceptance are pending. See the [Alpha 2 development preview](docs/alpha2-development-preview.md) for implemented changes, work in progress and test limitations. This is not a released version or a final changelog.
+- Manual Skill Inheritance for Normal, Triangle, Cross, Pentagon and Hexagon fusion, with a native-style skill selector, descriptions, undo/cancel and confirmation.
+- Golden-inspired dialogue fast-forward with START/SKIP/STOP, Rush-style four-arrow animation, a custom rewind sound, and start/stop/reactivation during manual dialogue choices.
+- Faster dialogue text and local text waits while retaining normal camera, character animation and event timing.
+- Targeted rendering, UI and weather corrections, including Dojima Residence, Aiya, Camp minimap visibility, battle help and the Fool MAX effect.
+- Reduced redundant rendering work in selected paths, with no claimed hardware FPS gain without measurements.
+- Strengthened save, log and exit synchronization; historical storage and heap concerns remain under investigation.
+- Corrected navigator callback, compact ring/portrait proportions and natural battle-to-result transitions in selected development tests.
+- Redesigned black-and-yellow Windows builder with Full installation, compatible Alpha 1 Update, and optional ISO-generated animated XMB icon with matching original audio.
+
+[Alpha 2 release notes](docs/releases/v0.1.0-alpha.2.md). See [Releases](https://github.com/MeMeNT0xMoRii/persona4-portable-psp/releases) for the published package.
 
 ## v0.1.0-alpha.1 — first public alpha (2026-12-08)
 

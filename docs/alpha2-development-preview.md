@@ -1,6 +1,6 @@
-# Alpha 2 — development preview
+# Alpha 2 — historical development preview
 
-Updated December 14, 2026 (b671 and Builder-017 acceptance candidate). **Experimental development progress, not release notes for an available build.** The latest public download is [Alpha 1](https://github.com/MeMeNT0xMoRii/persona4-portable-psp/releases/tag/v0.1.0-alpha.1). The summary incorporates development work through b671 and Builder-017. The maintainer's own Full installation and final PSP acceptance are pending. These are not final release notes.
+This page records development progress through b671 and Builder-017. For the release identity, download and limits, see [Alpha 2 release notes](releases/v0.1.0-alpha.2.md). Screenshots illustrate the features; actual hardware acceptance and coverage are recorded separately.
 
 ## Quality of life
 
@@ -23,7 +23,7 @@ Updated December 14, 2026 (b671 and Builder-017 acceptance candidate). **Experim
 - START can stop and reactivate fast-forward while a dialogue choice is open. Choices, name entry and mandatory confirmations remain manual. Earlier b665 behavior was confirmed in selected PSP scenes; b669, b671 and the latest packaged Full output were exercised in selected PPSSPP tests.
 - Faster text reveal/opening and shorter local row waits; automatic advancement in supported dialogue. A custom rewind sound replaces the normal mix while active, including manual-choice pauses, and the normal mix returns on stop/end.
 - Additional story timeline, camera and character animation acceleration was reverted for b669 to preserve normal animation timing. No global timescale, complete Golden speed parity, new FMV skip or hardware FPS gain is claimed.
-- The final b671 hardware and personal builder acceptance remains pending.
+- The maintainer has approved Alpha 2 for release; detailed PSP model, firmware and individual hardware-test coverage have not been separately reported.
 
 | Ready to fast-forward | Fast-forward active |
 | --- | --- |
@@ -69,9 +69,9 @@ Development builds include targeted fixes for:
 - Standalone Windows x64 preparation with a compatible original USA PS2 ISO and internet access for pinned dependency downloads. Development Full/Update checks reproduced the b671 native payload with an empty native/XMB/tool cache in the first GUI-action test, followed by a Unicode-path Full with validated cache; gameplay media caches were reused. A fully cold media build and a separate PC are not yet established.
 - Full and compatible Alpha 1 Update, verified resources and preservation of additional save/configuration files in the tested update copies.
 - Redesigned black-and-yellow two-column Windows interface, preserving the XMB preview and customization; optional ISO-generated XMB animated icon with matching original audio. PIC0 and animation can be selected independently; custom XMB artwork is supported.
-- Final personal Full build and PSP XMB playback are still being checked.
+- The maintainer has approved Alpha 2 for release; detailed PSP model, firmware and individual hardware-test coverage have not been separately reported.
 
-## Work still in progress
+## Work that was still open at the time of this preview
 
 - Final hardware checks of manual inheritance and dialogue fast-forward, including audio, choices and normal character motion.
 - Evaluation of historical save/storage and heap-guard concerns. Save/exit write safeguards have been strengthened and tested in isolated emulator profiles, but the original incidents have not been proven resolved.
@@ -80,4 +80,4 @@ Development builds include targeted fixes for:
 - Optional faster movement remains a future direction, not a confirmed Alpha 2 feature.
 - PSP-1000 support is a separate experimental 32 MB investigation, not a supported Alpha 2 configuration.
 
-Final release notes, download, compatibility claims and known issues will be updated after the actual release candidate and builder have been tested. There is no Alpha 2 download or release date announced here.
+For current availability, the owner decision and test limitations, see the linked release notes.
