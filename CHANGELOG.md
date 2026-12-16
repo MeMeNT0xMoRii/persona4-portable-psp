@@ -1,10 +1,16 @@
 # Changelog
 
+## v0.1.0-alpha.2 — Builder Hotfix 2 (2026-12-16)
+
+- Added a separately verified portable encoding fallback for P4CT012 after the affected PC still failed with HF1. Unverified outputs continue to be rejected; runtime b671 is unchanged.
+- Clean Full and separate fallback tests passed internally; affected-PC confirmation remains pending. Working Alpha 2 installations do not require rebuilding.
+- HF2 supersedes HF1 as the downloadable builder. If an installation uses the new portable P4CT012 output, use HF2 or a later compatible builder for updates; older builders may reject it.
+
 ## v0.1.0-alpha.2 — Builder Hotfix 1 (2026-12-16)
 
 - Corrected movie-encoding verification failures on some Windows systems without changing accepted media hashes or the b671 runtime.
-- Clean Full installation completed internally; affected-PC confirmation remains pending. Working Alpha 2 installations do not need rebuilding.
-- The HF1 package supersedes the original Builder-017 download. See [Alpha 2 release notes](docs/releases/v0.1.0-alpha.2.md).
+- Clean Full installation completed internally; the subsequent affected-PC retest still failed at P4CT012. Working Alpha 2 installations do not need rebuilding.
+- HF1 superseded the original Builder-017 download and has since been superseded by HF2. See [Alpha 2 release notes](docs/releases/v0.1.0-alpha.2.md).
 
 ## v0.1.0-alpha.2 — Alpha 2 (2026-12-14)
 
