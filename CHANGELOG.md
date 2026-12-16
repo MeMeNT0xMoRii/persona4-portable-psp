@@ -1,5 +1,11 @@
 # Changelog
 
+## v0.1.0-alpha.2 — Builder Hotfix 1 (2026-12-16)
+
+- Corrected movie-encoding verification failures on some Windows systems without changing accepted media hashes or the b671 runtime.
+- Clean Full installation completed internally; affected-PC confirmation remains pending. Working Alpha 2 installations do not need rebuilding.
+- The HF1 package supersedes the original Builder-017 download. See [Alpha 2 release notes](docs/releases/v0.1.0-alpha.2.md).
+
 ## v0.1.0-alpha.2 — Alpha 2 (2026-12-14)
 
 - Manual Skill Inheritance for Normal, Triangle, Cross, Pentagon and Hexagon fusion, with a native-style skill selector, descriptions, undo/cancel and confirmation.

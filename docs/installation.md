@@ -2,6 +2,8 @@
 
 **v0.1.0-alpha.2 (b671).** This guide describes the Alpha 2 Windows x64 preparation workflow. See the [release notes](releases/v0.1.0-alpha.2.md) for verification scope and download availability.
 
+**Builder Hotfix 1 — December 16, 2026.** The current Windows package is `0.1.0-alpha.2+builder.18.hf1`. It addresses a movie-encoding verification failure that could stop preparation on some Windows systems (including the reported P4CT012 error). The PSP runtime remains b671; there are no gameplay changes or relaxed media validation. Existing working Alpha 2 installations do not need to be rebuilt. A clean Full installation completed all preparation phases in internal testing; confirmation on the originally affected PC is still pending.
+
 ## What you need
 
 - A legally obtained, compatible original Persona 4 PlayStation 2 USA disc image (ISO, SLUS-21782). Other regions, modified images and UNDUB editions are not confirmed for this release. The utility checks compatibility.
@@ -11,8 +13,8 @@
 
 ## Full installation
 
-1. Download the [Alpha 2 Windows builder ZIP](https://github.com/MeMeNT0xMoRii/persona4-portable-psp/releases/download/v0.1.0-alpha.2/Persona4-PORTABLE-v0.1.0-alpha.2-Builder.zip) and [SHA256SUMS.txt](https://github.com/MeMeNT0xMoRii/persona4-portable-psp/releases/download/v0.1.0-alpha.2/SHA256SUMS.txt) from the [Alpha 2 release](https://github.com/MeMeNT0xMoRii/persona4-portable-psp/releases/tag/v0.1.0-alpha.2). The automatically generated Source code archives are not substitutes for the builder. For [Alpha 1](https://github.com/MeMeNT0xMoRii/persona4-portable-psp/releases/tag/v0.1.0-alpha.1), use its own [installation guide](https://github.com/MeMeNT0xMoRii/persona4-portable-psp/blob/a4e64f4eff0d0d94867972ba1b43f6949b18ff20/docs/installation.md) and matching checksum.
-2. Check the ZIP's SHA-256 with PowerShell: `Get-FileHash -Algorithm SHA256 -LiteralPath 'Persona4-PORTABLE-v0.1.0-alpha.2-Builder.zip'`. Compare the complete digest with the published checksum from the release. A checksum confirms identity, not that unknown software is trustworthy. Do not bypass security warnings.
+1. Download the [Alpha 2 Windows builder HF1 ZIP](https://github.com/MeMeNT0xMoRii/persona4-portable-psp/releases/download/v0.1.0-alpha.2/Persona4-PORTABLE-v0.1.0-alpha.2-Builder018-HF1.zip) and [SHA256SUMS.txt](https://github.com/MeMeNT0xMoRii/persona4-portable-psp/releases/download/v0.1.0-alpha.2/SHA256SUMS.txt) from the [Alpha 2 release](https://github.com/MeMeNT0xMoRii/persona4-portable-psp/releases/tag/v0.1.0-alpha.2). The automatically generated Source code archives are not substitutes for the builder. For [Alpha 1](https://github.com/MeMeNT0xMoRii/persona4-portable-psp/releases/tag/v0.1.0-alpha.1), use its own [installation guide](https://github.com/MeMeNT0xMoRii/persona4-portable-psp/blob/a4e64f4eff0d0d94867972ba1b43f6949b18ff20/docs/installation.md) and matching checksum.
+2. Check the ZIP's SHA-256 with PowerShell: `Get-FileHash -Algorithm SHA256 -LiteralPath 'Persona4-PORTABLE-v0.1.0-alpha.2-Builder018-HF1.zip'`. Compare the complete digest with the published checksum from the release. A checksum confirms identity, not that unknown software is trustworthy. Do not bypass security warnings.
 3. Extract the complete ZIP to a local Windows folder. Keep the executable, companion directories, helpers and source inputs together as supplied. Do not run only an EXE extracted in isolation.
 4. Open **Persona4 PORTABLE Builder.exe**. Choose **Full installation**, select the compatible ISO and a new local PC output folder. Do not build directly onto the PSP.
 5. Check the requirements, choose optional XMB appearance (description and animation/audio), select **Build & prepare** and wait for completion. Do not interrupt file copying or disconnect storage while writing.

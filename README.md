@@ -22,7 +22,7 @@
 >
 > **[Windows Builder — GitHub Releases](https://github.com/MeMeNT0xMoRii/persona4-portable-psp/releases)** · [Alpha 2 SHA-256 checksum](docs/releases/v0.1.0-alpha.2-SHA256SUMS.txt) · [Alpha 2 release notes](docs/releases/v0.1.0-alpha.2.md)
 >
-> **Alpha 2 is available now.** Released December 14, 2026. [Download the Windows Builder](https://github.com/MeMeNT0xMoRii/persona4-portable-psp/releases/download/v0.1.0-alpha.2/Persona4-PORTABLE-v0.1.0-alpha.2-Builder.zip) or visit the [release page](https://github.com/MeMeNT0xMoRii/persona4-portable-psp/releases/tag/v0.1.0-alpha.2).
+> **Alpha 2 is available now.** Released December 14, 2026; Windows Builder Hotfix 1 published December 16, 2026 (runtime b671 unchanged). [Download the Windows Builder (HF1)](https://github.com/MeMeNT0xMoRii/persona4-portable-psp/releases/download/v0.1.0-alpha.2/Persona4-PORTABLE-v0.1.0-alpha.2-Builder018-HF1.zip) or visit the [release page](https://github.com/MeMeNT0xMoRii/persona4-portable-psp/releases/tag/v0.1.0-alpha.2).
 >
 > [Installation guide](docs/installation.md) · [Windows builder](docs/windows-builder.md) · [Known issues](docs/known-issues.md) · [X / Twitter @P4Portable](https://x.com/P4Portable)
 >
@@ -106,7 +106,7 @@ A selection of screenshots from development builds, showing the widescreen UI, e
 
 The Windows preparation tool builds the PSP runtime and prepares game resources locally from your own legally obtained, compatible **Persona 4 (PS2, USA) ISO**. It is not a downloadable copy of the game.
 
-**Alpha 2 download:** [Windows Builder (23.76 MB)](https://github.com/MeMeNT0xMoRii/persona4-portable-psp/releases/download/v0.1.0-alpha.2/Persona4-PORTABLE-v0.1.0-alpha.2-Builder.zip) · [SHA256SUMS.txt](https://github.com/MeMeNT0xMoRii/persona4-portable-psp/releases/download/v0.1.0-alpha.2/SHA256SUMS.txt) · [Alpha 2 release](https://github.com/MeMeNT0xMoRii/persona4-portable-psp/releases/tag/v0.1.0-alpha.2). Verify the ZIP before extraction. GitHub's automatic source archives are not the builder. [Alpha 1 remains available](https://github.com/MeMeNT0xMoRii/persona4-portable-psp/releases/tag/v0.1.0-alpha.1).
+**Alpha 2 download:** [Windows Builder HF1 (23.77 MB)](https://github.com/MeMeNT0xMoRii/persona4-portable-psp/releases/download/v0.1.0-alpha.2/Persona4-PORTABLE-v0.1.0-alpha.2-Builder018-HF1.zip) · [SHA256SUMS.txt](https://github.com/MeMeNT0xMoRii/persona4-portable-psp/releases/download/v0.1.0-alpha.2/SHA256SUMS.txt) · [Alpha 2 release](https://github.com/MeMeNT0xMoRii/persona4-portable-psp/releases/tag/v0.1.0-alpha.2). Verify the ZIP before extraction. GitHub's automatic source archives are not the builder. [Alpha 1 remains available](https://github.com/MeMeNT0xMoRii/persona4-portable-psp/releases/tag/v0.1.0-alpha.1).
 
 1. Extract the entire Windows x64 builder ZIP to a local PC folder.
 2. Launch **Persona4 PORTABLE Builder.exe**.
