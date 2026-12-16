@@ -10,6 +10,7 @@
   <a href="#about-the-project">About</a> ·
   <a href="#screenshots">Screenshots</a> ·
   <a href="#whats-new-in-alpha-2">What’s new</a> ·
+  <a href="#alpha-3-development-preview">Alpha 3 preview</a> ·
   <a href="https://github.com/MeMeNT0xMoRii/persona4-portable-psp/releases">Releases</a> ·
   <a href="#installation">Installation</a> ·
   <a href="docs/known-issues.md">Known issues</a> ·
@@ -87,6 +88,22 @@ Use START to arm, activate or stop fast-forward. Required inputs and dialogue ch
 [More fast-forward screenshots, including manual dialogue choices](docs/alpha2-development-preview.md#story-scenes-and-manual-choices).
 
 [Full Alpha 2 release notes](docs/releases/v0.1.0-alpha.2.md) · [Known issues](docs/known-issues.md)
+
+## Alpha 3 development preview
+
+A first look at new quality-of-life features in development for Alpha 3.
+
+| Enemy weakness indicators | Social Stat progress bars |
+| --- | --- |
+| ![Weakness indicator during skill targeting](assets/screenshots/alpha3-b843-affinity.png) | ![Social Stats chart with progress bars](assets/screenshots/alpha3-b843-social-stats.png) |
+| Previously identified weaknesses help when selecting a target. | The status screen displays progress toward the next Social Stat rank. |
+| **Social Link dialogue hints** | **Cooking hints** |
+| ![Music-note hints alongside Social Link choices](assets/screenshots/alpha3-b843-social-link-hints.png) | ![Cooking choice with a bowl hint](assets/screenshots/alpha3-b843-cooking-hints.png) |
+| Music-note indicators provide feedback on available Social Link answers. | A bowl icon highlights a helpful cooking choice. |
+
+*Actual PPSSPP gameplay captures from development build b843. Work in progress; visuals and behavior may change. These features are not included in the currently downloadable Alpha 2 release. PSP hardware verification for this build is pending.*
+
+[Full Alpha 3 development preview](docs/alpha3-development-preview.md) · [Follow development on X](https://x.com/P4Portable)
 
 ## Screenshots
 
