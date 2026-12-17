@@ -1,8 +1,8 @@
 # Alpha 3 development preview
 
-[Back to the project README](../README.md) · [Latest public release (Alpha 2)](https://github.com/MeMeNT0xMoRii/persona4-portable-psp/releases/tag/v0.1.0-alpha.2)
+[Back to the project README](../README.md) · [Alpha 3 release notes](releases/v0.1.0-alpha.3.md)
 
-Alpha 3 is in active development. These four screenshots show selected new quality-of-life features from build **b843**, captured in PPSSPP at the native PSP resolution of 480 × 272. They are unedited development captures, not a released build or a claim of PSP hardware validation.
+These four screenshots document development leading up to Alpha 3 and show selected new quality-of-life features from build **b843**, captured in PPSSPP at the native PSP resolution of 480 × 272. They are unedited development captures, not a released build or a claim of PSP hardware validation.
 
 ## Enemy weakness indicators
 
@@ -30,6 +30,6 @@ A bowl icon provides a visual hint in cooking choices.
 
 ---
 
-**Work in progress:** presentation and behavior may change before Alpha 3. No release date or performance claim is implied. Alpha 2 remains the current public download.
+**Historical development captures:** final b844 has additional polish. See the release notes for actual scope and testing limits. No hardware performance claim is implied.
 
 Persona4 PORTABLE is an unofficial, non-commercial fan project. Persona 4 and its associated content belong to their respective rights holders.

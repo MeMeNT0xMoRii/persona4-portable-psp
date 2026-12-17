@@ -1,36 +1,32 @@
-# Installation — Persona4 PORTABLE Alpha 2
+# Installation — Persona4 PORTABLE Alpha 3
 
-**v0.1.0-alpha.2 (b671).** This guide describes the Alpha 2 Windows x64 preparation workflow. See the [release notes](releases/v0.1.0-alpha.2.md) for verification scope and download availability.
+**Runtime b844 · Windows x64 Builder-002 Notices01 · Full only.** [Release notes](releases/v0.1.0-alpha.3.md).
 
-**Builder Hotfix 2 — December 16, 2026.** The current Windows package is `0.1.0-alpha.2+builder.19.hf2`. HF1 did not resolve the reported P4CT012 movie verification failure on the affected PC. HF2 adds a separately verified portable fallback for that movie; unverified outputs remain rejected. The PSP runtime remains b671, with no gameplay changes. A clean Full installation and separate fallback tests succeeded on the development host; confirmation on the affected PC is still pending. Working Alpha 2 installations do not need rebuilding.
+## Requirements
 
-## What you need
-
-- A legally obtained, compatible original Persona 4 PlayStation 2 USA disc image (ISO, SLUS-21782). Other regions, modified images and UNDUB editions are not confirmed for this release. The utility checks compatibility.
-- A Windows x64 PC, local disk space for the ISO, compiler/cache, intermediate resources and output, and internet access for the initial required dependency downloads unless a verified offline workflow is supplied. Plan around 45 GB free on the PC for a fresh build and caches (planning allowance, not a measured minimum). Exact Windows version coverage is not established; see [compatibility](compatibility.md).
-- A homebrew-capable PSP with 64 MB RAM (Go/2000/3000 target models; actual tested devices listed in [compatibility](compatibility.md)). PSP-1000 support is not established.
-- Enough free storage on the PSP. Keep a private backup of your existing installation and saves.
+- Compatible, legally obtained original Persona 4 PS2 USA ISO (SLUS-21782). Other editions are not established.
+- Windows x64, internet access for first-time dependency downloads, and substantial free space for ISO, temporary build files, cache and output (around 45 GB planning allowance from the earlier workflow, not a measured Alpha 3 minimum).
+- Homebrew-capable PSP Go, PSP-2000 or PSP-3000 target device with healthy storage. The tested default output occupies about 5.95 GB (5.54 GiB); allow at least 6 GB plus headroom. PSP-1000 unsupported.
+- External backups of your saves and any earlier installation.
 
 ## Full installation
 
-1. Download the [Alpha 2 Windows builder HF2 ZIP](https://github.com/MeMeNT0xMoRii/persona4-portable-psp/releases/download/v0.1.0-alpha.2/Persona4-PORTABLE-v0.1.0-alpha.2-Builder019-HF2.zip) and [SHA256SUMS.txt](https://github.com/MeMeNT0xMoRii/persona4-portable-psp/releases/download/v0.1.0-alpha.2/SHA256SUMS.txt) from the [Alpha 2 release](https://github.com/MeMeNT0xMoRii/persona4-portable-psp/releases/tag/v0.1.0-alpha.2). The automatically generated Source code archives are not substitutes for the builder. For [Alpha 1](https://github.com/MeMeNT0xMoRii/persona4-portable-psp/releases/tag/v0.1.0-alpha.1), use its own [installation guide](https://github.com/MeMeNT0xMoRii/persona4-portable-psp/blob/a4e64f4eff0d0d94867972ba1b43f6949b18ff20/docs/installation.md) and matching checksum.
-2. Check the ZIP's SHA-256 with PowerShell: `Get-FileHash -Algorithm SHA256 -LiteralPath 'Persona4-PORTABLE-v0.1.0-alpha.2-Builder019-HF2.zip'`. Compare the complete digest with the published checksum from the release. A checksum confirms identity, not that unknown software is trustworthy. Do not bypass security warnings.
-3. Extract the complete ZIP to a local Windows folder. Keep the executable, companion directories, helpers and source inputs together as supplied. Do not run only an EXE extracted in isolation.
-4. Open **Persona4 PORTABLE Builder.exe**. Choose **Full installation**, select the compatible ISO and a new local PC output folder. Do not build directly onto the PSP.
-5. Check the requirements, choose optional XMB appearance (description and animation/audio), select **Build & prepare** and wait for completion. Do not interrupt file copying or disconnect storage while writing.
-6. Connect the PSP in USB mode (or use its supported storage access). Copy the **entire** generated `P4P` directory into `PSP/GAME/`, so the executable is at `PSP/GAME/P4P/EBOOT.PBP`. For an established categories plugin, a compatible subfolder layout may be used only if confirmed; do not assume all plugins/paths work.
-7. Safely disconnect storage. From Game on the XMB, launch **Persona4 PORTABLE**. Check boot, load/new game, normal movement and menu navigation.
+1. Download [the ZIP](https://github.com/MeMeNT0xMoRii/persona4-portable-psp/releases/download/v0.1.0-alpha.3/Persona4-PORTABLE-v0.1.0-alpha.3-Builder002-Notices01.zip) and [SHA-256 file](https://github.com/MeMeNT0xMoRii/persona4-portable-psp/releases/download/v0.1.0-alpha.3/Persona4-PORTABLE-v0.1.0-alpha.3-Builder002-Notices01.zip.sha256) from [the Alpha 3 release page](https://github.com/MeMeNT0xMoRii/persona4-portable-psp/releases/tag/v0.1.0-alpha.3). GitHub's automatic source archives are not the builder.
+2. Verify with PowerShell: `Get-FileHash -Algorithm SHA256 -LiteralPath 'Persona4-PORTABLE-v0.1.0-alpha.3-Builder002-Notices01.zip'`. Compare the complete digest, extract the complete ZIP into a fresh local Windows folder (the inner directory is still named Builder002) and keep all companion files together.
+3. Open **Persona4 PORTABLE Builder.exe**, choose **Full installation**, select a compatible legally obtained original Persona 4 PS2 USA ISO (SLUS-21782), and a fresh local output folder. Keep the default XMB settings for the tested path.
+4. Choose **Build & prepare**. Wait for all 7 phases and Ready. Never transfer an incomplete output; do not bypass verification. Internet access is needed for first-time pinned dependency downloads.
+5. Back up your saves externally and your existing installation. Copy the complete generated `P4P` folder into `PSP/GAME/` on healthy storage in a supported 64 MB RAM PSP, then safely disconnect and launch from the XMB. Use backed-up copies for testing.
+ 
+## Cache and first-time preparation
 
-Keep the local build/cache, `prepare.log` and `P4P/installation.json` on the PC if you need to resume or troubleshoot. Do not publish the locally generated game folder. For future updates see [Windows builder](windows-builder.md); for errors see [troubleshooting](troubleshooting.md).
+The default cache is `%LOCALAPPDATA%\P4P\Cache`. Press **Ctrl+K** before starting to choose another dedicated, writable cache folder. Keep it separate from the ISO, program and output. If the compiler cache path is too long or contains non-ASCII characters, the builder can prompt for a short ASCII cache folder (maximum 64 characters). Advanced overrides: `--build-cache` and `--native-cache`. Ensure adequate free space on both cache and output drives.
 
 ## Existing installations and saves
 
-Use a separate fresh folder or keep an independent backup before installing a new build. Do not overwrite or delete your original saves, do not mix unknown runtime/resource versions, and do not assume that a save from another edition or emulator is interchangeable. Compatible Alpha 1 updates were checked on isolated copies, including existing save/backup/configuration files. Back up saves externally; this is not a general save compatibility or storage safety guarantee. Never attach saves or save hashes to reports.
+Update from Alpha 1 or Alpha 2 is not supported by this package. Build to a new folder, back up your installation and saves, never apply individual runtime or data files to older versions, and do not assume universal save compatibility. Keep original backups outside PSP storage. Stop on save or storage anomalies.
 
 ## PPSSPP
 
-Use an isolated emulator profile and the complete generated installation, not an EBOOT alone. Select the local EBOOT from the generated P4P folder (or place the complete folder in the emulator's configured memory-stick GAME directory). See the actual tested version and scope in [compatibility](compatibility.md). Emulator results do not guarantee real PSP behavior.
+Use an isolated emulator profile and the complete generated P4P folder. The packaged b844 was smoke-tested in PPSSPP 1.20.4.
 
-## Updating from Alpha 1
-
-Use **Update existing installation** with the same supported ISO and a compatible Alpha 1 `P4P` folder. Choose a separate PC output directory. Apply every entry in `copy_into_p4p` from `P4P-update/update.json` together to a backup copy. Do not mix individual EBOOT/data files or delete saves. If the builder requires Full installation, follow the Full workflow. If an installation uses the new portable P4CT012 output, use HF2 or a later compatible builder for updates; older builders may reject it.
+[Known issues](known-issues.md) · [Windows builder](windows-builder.md) · [Troubleshooting](troubleshooting.md) · [Historical Alpha 2 installation](https://github.com/MeMeNT0xMoRii/persona4-portable-psp/blob/3a85a34da0792366868ecb0f75a1daa88d8050cf/docs/installation.md).

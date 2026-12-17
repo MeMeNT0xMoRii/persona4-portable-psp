@@ -9,8 +9,8 @@
 <p align="center">
   <a href="#about-the-project">About</a> ·
   <a href="#screenshots">Screenshots</a> ·
-  <a href="#whats-new-in-alpha-2">What’s new</a> ·
-  <a href="#alpha-3-development-preview">Alpha 3 preview</a> ·
+  <a href="#whats-new-in-alpha-3">What’s new</a> ·
+  <a href="#alpha-3-development-preview">Alpha 3 screenshots</a> ·
   <a href="https://github.com/MeMeNT0xMoRii/persona4-portable-psp/releases">Releases</a> ·
   <a href="#installation">Installation</a> ·
   <a href="docs/known-issues.md">Known issues</a> ·
@@ -19,15 +19,13 @@
   <a href="#credits">Credits</a>
 </p>
 
-> **Alpha 2 — [v0.1.0-alpha.2](docs/releases/v0.1.0-alpha.2.md)** · Runtime b671. Manual skill inheritance, dialogue fast-forward, rendering and stability work, and the updated XMB-capable Windows builder.
+> **Alpha 3 — [v0.1.0-alpha.3](docs/releases/v0.1.0-alpha.3.md)** · Runtime b844 · Released December 17, 2026 · Experimental alpha · **Full installation only**.
 >
-> **[Windows Builder — GitHub Releases](https://github.com/MeMeNT0xMoRii/persona4-portable-psp/releases)** · [Alpha 2 SHA-256 checksum](docs/releases/v0.1.0-alpha.2-SHA256SUMS.txt) · [Alpha 2 release notes](docs/releases/v0.1.0-alpha.2.md)
+> [Windows Builder-002 Notices01](https://github.com/MeMeNT0xMoRii/persona4-portable-psp/releases/download/v0.1.0-alpha.3/Persona4-PORTABLE-v0.1.0-alpha.3-Builder002-Notices01.zip) · [SHA-256 checksum](https://github.com/MeMeNT0xMoRii/persona4-portable-psp/releases/download/v0.1.0-alpha.3/Persona4-PORTABLE-v0.1.0-alpha.3-Builder002-Notices01.zip.sha256) · [Release notes](docs/releases/v0.1.0-alpha.3.md) · [Release page](https://github.com/MeMeNT0xMoRii/persona4-portable-psp/releases/tag/v0.1.0-alpha.3)
 >
-> **Alpha 2 is available now.** Released December 14, 2026; Windows Builder Hotfix 2 published December 16, 2026 (runtime b671 unchanged). [Download the Windows Builder (HF2)](https://github.com/MeMeNT0xMoRii/persona4-portable-psp/releases/download/v0.1.0-alpha.2/Persona4-PORTABLE-v0.1.0-alpha.2-Builder019-HF2.zip) or visit the [release page](https://github.com/MeMeNT0xMoRii/persona4-portable-psp/releases/tag/v0.1.0-alpha.2).
+> Tested on the development Windows host and in PPSSPP; the maintainer has begun PSP Go playtesting without reported critical errors so far. Independent clean-host installation, broader hardware compatibility and complete playthrough remain unverified. A prior movie-verification failure on an affected PC remains unresolved.
 >
-> [Installation guide](docs/installation.md) · [Windows builder](docs/windows-builder.md) · [Known issues](docs/known-issues.md) · [X / Twitter @P4Portable](https://x.com/P4Portable)
->
-> The maintainer has approved Alpha 2 for release; detailed PSP model, firmware and individual hardware-test coverage have not been separately reported. A compatible original Persona 4 PS2 USA ISO is required. This is an early alpha. [Alpha 1 release](https://github.com/MeMeNT0xMoRii/persona4-portable-psp/releases/tag/v0.1.0-alpha.1).
+> [Installation](docs/installation.md) · [Windows builder](docs/windows-builder.md) · [Known issues](docs/known-issues.md) · [Compatibility](docs/compatibility.md) · [Reporting guide](docs/reporting.md) · [Alpha 2 release](https://github.com/MeMeNT0xMoRii/persona4-portable-psp/releases/tag/v0.1.0-alpha.2) · [X / Twitter @P4Portable](https://x.com/P4Portable)
 
 ## About the project
 
@@ -44,7 +42,7 @@ The goal is to preserve the original game's atmosphere, mechanics and visual ide
 - **Custom PSP presentation:** project-specific XMB title and artwork, with local appearance customization in the experimental Windows preparation tool.
 - **Graphics and performance:** ongoing renderer, texture, effect, memory and frame-pacing improvements, with an emphasis on preserving visual quality.
 - **Stability and testing:** iterative hardware and PPSSPP testing, crash investigation, save/load checks and regression fixes.
-- **Windows preparation:** Alpha 2 targets b671 with the updated Windows x64 Full and Update preparation path. See the release notes for exact verification scope.
+- **Windows preparation:** Alpha 3 targets b844 with Builder-002, Full installation only. See the release notes for exact verification scope.
 
 The project is not yet a certified complete playthrough. Some graphical glitches, performance drops and stability issues remain under investigation.
 
@@ -52,46 +50,21 @@ The project is not yet a certified complete playthrough. Some graphical glitches
 
 The project aims for stable **30 FPS** on original PSP hardware, with **20–30 FPS** as the target range for particularly demanding scenes. These are development targets, not guaranteed frame rates. Emulator results are not treated as PSP hardware benchmarks.
 
-## What's new in Alpha 2
+## What's new in Alpha 3
 
-- Manual Skill Inheritance for Normal, Triangle, Cross, Pentagon and Hexagon fusion, with a native-style skill selector, descriptions, undo/cancel and confirmation.
-- Golden-inspired dialogue fast-forward with START/SKIP/STOP, Rush-style four-arrow animation, a custom rewind sound, and start/stop/reactivation during manual dialogue choices.
-- Faster dialogue text and local text waits while retaining normal camera, character animation and event timing.
-- Targeted rendering, UI and weather corrections, including Dojima Residence, Aiya, Camp minimap visibility, battle help and the Fool MAX effect.
-- Reduced redundant rendering work in selected paths, with no claimed hardware FPS gain without measurements.
-- Strengthened save, log and exit synchronization; historical storage and heap concerns remain under investigation.
-- Corrected navigator callback, compact ring/portrait proportions and natural battle-to-result transitions in selected development tests.
-- Redesigned black-and-yellow Windows builder with Full installation, compatible Alpha 1 Update, and optional ISO-generated animated XMB icon with matching original audio.
+- **Portable Extras:** access optional QoL settings from the in-game Config menu, including Faster Walking on supported town routes, difficulty selection in supported gameplay states, and a read-only monthly calendar.
+- **School Hints:** optional markers for verified classroom and exam answers.
+- **Social Link Hints:** optional music-note rankings for supported dialogue choices, with locked-choice indicators and heart markers for selected verified relationship choices.
+- **Cooking Hints:** optional bowl markers for supported recipes.
+- **Affinity Assist:** optional weakness indicators for appropriate skills and targets, based only on previously discovered enemy weaknesses.
+- **Social Stat progress:** progress bars and remaining points to the next rank (or MAX) in the protagonist's status screen.
+- **Presentation and runtime:** further widescreen UI, card/fusion and battle presentation refinements, selected field/battle transition fixes, and targeted memory/cache and rendering improvements. Performance and stability are still in development.
 
-### Manual Skill Inheritance
-
-Choose inherited skills instead of rerolling. All five standard fusion methods are supported.
-
-| Hexagon Spread — six Personas | Pentagon Spread — five Personas |
-| --- | --- |
-| ![Trumpeter with manually selected skills](assets/screenshots/alpha2-msi-hexagon.webp) | ![Black Frost with manually selected skills](assets/screenshots/alpha2-msi-pentagon.webp) |
-| Choose eligible inherited skills and review their descriptions. | Selected skills appear in the fusion result preview. |
-
-*Alpha 2 feature screenshots; not part of Alpha 1.*
-
-### Dialogue Fast Forward
-
-Use START to arm, activate or stop fast-forward. Required inputs and dialogue choices remain manual.
-
-| Ready to fast-forward | Fast-forward active |
-| --- | --- |
-| ![START SKIP prompt in the Velvet Room](assets/screenshots/alpha2-ff-velvet-ready.webp) | ![START STOP and rewind effect in the Velvet Room](assets/screenshots/alpha2-ff-velvet-active.webp) |
-| START SKIP — ready, normal playback | START STOP — active, animated arrows and rewind effect |
-
-*Alpha 2 development captures; not part of Alpha 1.*
-
-[More fast-forward screenshots, including manual dialogue choices](docs/alpha2-development-preview.md#story-scenes-and-manual-choices).
-
-[Full Alpha 2 release notes](docs/releases/v0.1.0-alpha.2.md) · [Known issues](docs/known-issues.md)
+[Full Alpha 3 release notes](docs/releases/v0.1.0-alpha.3.md) · [Alpha 2 release notes (historical)](docs/releases/v0.1.0-alpha.2.md) · [Alpha 2 feature screenshots](docs/alpha2-development-preview.md)
 
 ## Alpha 3 development preview
 
-A first look at new quality-of-life features in development for Alpha 3.
+Selected quality-of-life features captured during Alpha 3 development.
 
 | Enemy weakness indicators | Social Stat progress bars |
 | --- | --- |
@@ -101,9 +74,9 @@ A first look at new quality-of-life features in development for Alpha 3.
 | ![Music-note hints alongside Social Link choices](assets/screenshots/alpha3-b843-social-link-hints.png) | ![Cooking choice with a bowl hint](assets/screenshots/alpha3-b843-cooking-hints.png) |
 | Music-note indicators provide feedback on available Social Link answers. | A bowl icon highlights a helpful cooking choice. |
 
-*Actual PPSSPP gameplay captures from development build b843. Work in progress; visuals and behavior may change. These features are not included in the currently downloadable Alpha 2 release. PSP hardware verification for this build is pending.*
+*Archived PPSSPP gameplay captures from development build b843, not new screenshots of b844. Final b844 includes further polish; these images do not establish PSP hardware verification.*
 
-[Full Alpha 3 development preview](docs/alpha3-development-preview.md) · [Follow development on X](https://x.com/P4Portable)
+[Full screenshot gallery](docs/alpha3-development-preview.md) · [Follow development on X](https://x.com/P4Portable)
 
 ## Screenshots
 
@@ -121,50 +94,40 @@ A selection of screenshots from development builds, showing the widescreen UI, e
 
 ## Installation
 
-The Windows preparation tool builds the PSP runtime and prepares game resources locally from your own legally obtained, compatible **Persona 4 (PS2, USA) ISO**. It is not a downloadable copy of the game.
+The local Windows preparation utility requires a compatible, legally obtained original Persona 4 PS2 USA ISO. No prebuilt game download is provided.
 
-**Alpha 2 download:** [Windows Builder HF2 (23.77 MB)](https://github.com/MeMeNT0xMoRii/persona4-portable-psp/releases/download/v0.1.0-alpha.2/Persona4-PORTABLE-v0.1.0-alpha.2-Builder019-HF2.zip) · [SHA256SUMS.txt](https://github.com/MeMeNT0xMoRii/persona4-portable-psp/releases/download/v0.1.0-alpha.2/SHA256SUMS.txt) · [Alpha 2 release](https://github.com/MeMeNT0xMoRii/persona4-portable-psp/releases/tag/v0.1.0-alpha.2). Verify the ZIP before extraction. GitHub's automatic source archives are not the builder. [Alpha 1 remains available](https://github.com/MeMeNT0xMoRii/persona4-portable-psp/releases/tag/v0.1.0-alpha.1).
+**Alpha 3 download:** [Windows Builder-002 Notices01 (22.82 MB)](https://github.com/MeMeNT0xMoRii/persona4-portable-psp/releases/download/v0.1.0-alpha.3/Persona4-PORTABLE-v0.1.0-alpha.3-Builder002-Notices01.zip) · [SHA-256 file](https://github.com/MeMeNT0xMoRii/persona4-portable-psp/releases/download/v0.1.0-alpha.3/Persona4-PORTABLE-v0.1.0-alpha.3-Builder002-Notices01.zip.sha256) · [Release](https://github.com/MeMeNT0xMoRii/persona4-portable-psp/releases/tag/v0.1.0-alpha.3)
 
-1. Extract the entire Windows x64 builder ZIP to a local PC folder.
-2. Launch **Persona4 PORTABLE Builder.exe**.
-3. Choose **Full installation**, select your compatible original PS2 ISO and a new output folder.
-4. Select **Build & prepare** and wait until the entire installation has been verified.
-5. Copy the complete generated `P4P` folder to `PSP/GAME/` on your PSP.
-6. Launch **Persona4 PORTABLE** from the XMB.
+1. Download the Windows builder ZIP and its `.zip.sha256` checksum file from the release page. GitHub's automatic source archives are not the builder.
+2. Verify the SHA-256, extract the complete ZIP into a fresh local Windows folder and keep all companion files together.
+3. Open **Persona4 PORTABLE Builder.exe**, choose **Full installation**, select a compatible legally obtained original Persona 4 PS2 USA ISO (SLUS-21782), and a fresh local output folder. Keep the default XMB settings for the tested path. The default cache is `%LOCALAPPDATA%\P4P\Cache`; press Ctrl+K before starting to select another drive or dedicated folder.
+4. Choose **Build & prepare**. Wait for all 7 phases and Ready. Never transfer an incomplete output; do not bypass verification. Internet access is needed for first-time pinned dependency downloads.
+5. Back up your saves externally and your existing installation. Copy the complete generated `P4P` folder into `PSP/GAME/` on healthy storage in a supported 64 MB RAM PSP, then safely disconnect. Use backed-up copies for testing.
 
-The verified update mode checks an existing compatible installation and prepares the matched replacement files in a separate folder. Back up the game folder and saves first. Follow the [update instructions](docs/windows-builder.md#build-and-update).
-
-[Detailed installation guide](docs/installation.md) · [Builder and update guide](docs/windows-builder.md) · [Troubleshooting](docs/troubleshooting.md)
-
-### Help improve the alpha
-
-Encountered a bug, crash, graphical glitch or performance issue? Report it and help improve Persona4 PORTABLE.
-
-[Reporting guide](docs/reporting.md) · [Issue forms](https://github.com/MeMeNT0xMoRii/persona4-portable-psp/issues/new/choose) · [Known issues](docs/known-issues.md).
+The tested installation occupies approximately 5.95 GB. Alpha 3 does not provide in-place upgrades; retain a backup of your old installation and saves. [Detailed guide](docs/installation.md) · [Troubleshooting](docs/troubleshooting.md).
 
 ### Compatibility
 
 | Platform | Status |
 | --- | --- |
-| PSP Go | 64 MB target; see compatibility for actual test coverage |
-| PSP-3000 | 64 MB target; see compatibility for actual test coverage |
-| PSP-2000 | 64 MB target; see compatibility for actual test coverage |
-| PSP-1000 | 32 MB; not supported by this alpha |
-| PPSSPP | Packaged b671 Full output exercised in PPSSPP 1.20.4 |
-| Windows x64 | Full and Update checked on development host; broader host compatibility untested |
+| PSP Go | Maintainer's limited b844 playtest; no critical errors reported so far |
+| PSP-2000 / PSP-3000 | 64 MB targets; b844 hardware validation not established |
+| PSP-1000 | 32 MB; unsupported |
+| PPSSPP | Packaged b844 Full output exercised in 1.20.4 |
+| Windows x64 | Final development-host Full with verified warm native/tool/media caches; final cold build and independent clean-host testing open |
 
-See [compatibility and testing scope](docs/compatibility.md). No complete playthrough or fixed frame rate is guaranteed.
+[Compatibility and testing scope](docs/compatibility.md) · [Known issues](docs/known-issues.md).
 
 ## Roadmap
 
-### After Alpha 2
+### After Alpha 3
 
 | Area | Direction |
 | --- | --- |
 | Performance and graphics | Investigate further renderer, memory and asset-processing improvements while preserving existing UI and QoL |
-| Cutscene fast-forward | Investigate safe broader story acceleration; not part of Alpha 2 |
-| UI refinements | Continue adapting remaining menus and card presentation |
-| Movement speed | Investigate optional faster movement without breaking scripted events |
+| Cutscene fast-forward | Investigate safe broader story acceleration; not included in Alpha 3 |
+| UI refinements | Continue improving fusion, lighting, hint alignment and other presentation issues |
+| Movement speed | Expand supported Faster Walking routes safely, without affecting scripted events or TV World |
 | Stability | Investigate outstanding storage and memory issues and long-session behavior |
 | PSP-1000 | Separate experimental 32 MB investigation; no support promise |
 
@@ -183,15 +146,15 @@ Use the [reporting guide](docs/reporting.md) and [issue forms](https://github.co
 - [PSPDEV / PSPSDK](https://github.com/pspdev/pspsdk) — the PSP development toolchain and SDK.
 - [MeMeNT0xMoRii / original development fork](https://github.com/MeMeNT0xMoRii/persona4-portable) — project direction, custom presentation, widescreen adaptation, debugging, QA and further development.
 
-Development is substantially AI-assisted, with hands-on hardware testing, reference comparisons, visual design and project decisions led by the maintainer. See [Credits](CREDITS.md), [license scope](LICENSE.md) and [third-party notices](THIRD_PARTY.md). The exact distribution inventory must match the actual downloadable package.
+Development is substantially AI-assisted, with hands-on hardware testing, reference comparisons, visual design and project decisions led by the maintainer. See [Credits](CREDITS.md), [license scope](LICENSE.md) and [third-party notices](THIRD_PARTY.md). See the component notices included in the published Notices01 archive.
 
 ## Rights and distribution
 
 Persona4 PORTABLE is an unofficial, non-commercial fan project and is not affiliated with or endorsed by Atlus, Sega or Sony. Persona 4 and its associated content belong to their respective rights holders.
 
-The intended distribution is a local preparation utility, not a copy of the game. Do not redistribute an original game ISO, generated game executable, extracted game resources or private saves. Raikaru's own contributions are available under CC0 1.0, with automated pinned downloads and local builds expressly confirmed. Original game material and other third-party rights remain subject to separate review. See [distribution policy](docs/distribution.md).
+The intended distribution is a local preparation utility, not a copy of the game. Do not redistribute an original game ISO, generated game executable, extracted game resources or private saves. Raikaru's own contributions are available under CC0 1.0, with automated pinned downloads and local builds expressly confirmed. Original game material and other third-party rights remain subject to separate review; the publication does not establish complete rights clearance. See [distribution policy](docs/distribution.md).
 
 
 ## Project resources
 
-[Changelog](CHANGELOG.md) · [Alpha 2 release notes](docs/releases/v0.1.0-alpha.2.md) · [Alpha 1 release notes](docs/releases/v0.1.0-alpha.1.md) · [Contributing](CONTRIBUTING.md) · [Security](SECURITY.md) · [Community guidelines](CODE_OF_CONDUCT.md)
+[Changelog](CHANGELOG.md) · [Alpha 3 release notes](docs/releases/v0.1.0-alpha.3.md) · [Alpha 2 release notes](docs/releases/v0.1.0-alpha.2.md) · [Alpha 1 release notes](docs/releases/v0.1.0-alpha.1.md) · [Contributing](CONTRIBUTING.md) · [Security](SECURITY.md) · [Community guidelines](CODE_OF_CONDUCT.md)

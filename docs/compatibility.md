@@ -1,13 +1,16 @@
-# Compatibility and testing — Alpha 2
+# Compatibility and testing — Alpha 3
 
-Runtime b671; Windows x64 builder. This is an early experimental native PSP port of the original USA PS2 game, not Golden.
+Runtime b844; Windows x64 Builder-002 Notices01 (documentation-only repack). This is an experimental native PSP port of the original USA PS2 game, not Golden.
 
 | Environment | Coverage |
 | --- | --- |
-| PSP Go / PSP-2000 / PSP-3000 | 64 MB target models. The maintainer has approved Alpha 2 for release; detailed PSP model, firmware and individual hardware-test coverage have not been separately reported. |
-| PSP-1000 | 32 MB; unsupported by this alpha. Separate experiment only. |
-| PPSSPP | 1.20.4 development tests from packaged Full output: boot, load, natural battle-to-result transitions, dialogue FF and one manual inheritance fusion. Earlier development tests covered save/reload. |
-| Windows x64 | GUI-action Full with initially empty native/XMB/tool caches, Unicode-path Full and compatible Update tested on development host. HF2 completed a clean Full media build and compatible Update on the development host, with separate verified P4CT012 fallback tests. Independent clean PC/VM and originally affected-PC confirmation not established. |
-| PS2 disc | Compatible USA SLUS-21782; other regions, modified images and UNDUB editions not established. |
+| PSP Go | Limited maintainer playtest on reported builder-generated b844; no critical errors reported so far. About 45 minutes of hardware logs reviewed; no complete playthrough or save-safety guarantee. |
+| PSP-2000 / PSP-3000 | 64 MB targets; b844 hardware testing not established. |
+| PSP-1000 | 32 MB; unsupported. |
+| PPSSPP | 1.20.4, packaged b844 Full boot/load/movement/menu smoke; additional targeted development tests. |
+| Windows x64 | Original Builder-002 Full 7/7 on development host: verified warm native/tool/media cache. First-use pinned downloads and native replay tested on an earlier packaging variant. Final cold build, independent Windows host without D: and cold-media compatibility unverified. Update disabled. |
+| PS2 disc | Compatible USA SLUS-21782; other editions not established. |
 
-Performance target: stable 30 FPS where possible; demanding scenes can be slower. No complete playthrough or device-wide compatibility guarantee. See [release notes](releases/v0.1.0-alpha.2.md) and [known issues](known-issues.md).
+Performance target remains stable 30 FPS where possible; actual performance varies significantly. No device-wide, full-playthrough or save compatibility guarantee.
+
+[Release notes](releases/v0.1.0-alpha.3.md) · [Known issues](known-issues.md).

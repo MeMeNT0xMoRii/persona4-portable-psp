@@ -1,9 +1,24 @@
 # Changelog
 
+## v0.1.0-alpha.3 — b844 / Builder-002 Notices01 (2026-12-17)
+
+- **Portable Extras:** access optional QoL settings from the in-game Config menu, including Faster Walking on supported town routes, difficulty selection in supported gameplay states, and a read-only monthly calendar.
+- **School Hints:** optional markers for verified classroom and exam answers.
+- **Social Link Hints:** optional music-note rankings for supported dialogue choices, with locked-choice indicators and heart markers for selected verified relationship choices.
+- **Cooking Hints:** optional bowl markers for supported recipes.
+- **Affinity Assist:** optional weakness indicators for appropriate skills and targets, based only on previously discovered enemy weaknesses.
+- **Social Stat progress:** progress bars and remaining points to the next rank (or MAX) in the protagonist's status screen.
+- **Presentation and runtime:** further widescreen UI, card/fusion and battle presentation refinements, selected field/battle transition fixes, and targeted memory/cache and rendering improvements. Performance and stability are still in development.
+- Windows x64 Builder-002 Full-only build; user-local default cache, explicit cache selection, unchanged b844 payload and accepted appearance. Update is disabled; final cold-host/media compatibility remains open.
+- Notices01: documentation-only repack, supplemental Expat and mpdecimal license texts, FreeType and IJG acknowledgments, and clarified component provenance/Windows runtime terms. Functional bytes unchanged; no new runtime tests.
+- Limited PSP Go owner playtest, not a full playthrough or device-wide guarantee.
+
+[Alpha 3 release notes](docs/releases/v0.1.0-alpha.3.md).
+
 ## v0.1.0-alpha.2 — Builder Hotfix 2 (2026-12-16)
 
 - Added a separately verified portable encoding fallback for P4CT012 after the affected PC still failed with HF1. Unverified outputs continue to be rejected; runtime b671 is unchanged.
-- Clean Full and separate fallback tests passed internally; affected-PC confirmation remains pending. Working Alpha 2 installations do not require rebuilding.
+- Clean Full and separate fallback tests passed internally; the affected-PC retest passed P4CT012 but stopped at P4CT017 (Full not completed). Working Alpha 2 installations do not require rebuilding.
 - HF2 supersedes HF1 as the downloadable builder. If an installation uses the new portable P4CT012 output, use HF2 or a later compatible builder for updates; older builders may reject it.
 
 ## v0.1.0-alpha.2 — Builder Hotfix 1 (2026-12-16)
